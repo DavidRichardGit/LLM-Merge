@@ -1,0 +1,12 @@
+sample,token_accuracy,exact_match,true_class,pred_class
+1,1.0,True,ours,ours
+2,0.4166666666666667,False,ours,other
+3,1.0,True,ours,ours
+4,1.0,True,other,other
+5,1.0,True,mixed,mixed
+6,0.9795918367346939,True,ours,ours
+7,1.0,True,ours,ours
+8,0.4166666666666667,False,base,other
+9,0.9666666666666667,True,ours,ours
+10,1.0,True,theirs,theirs
+11,1.0,True,theirs,theirs

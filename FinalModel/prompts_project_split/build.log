@@ -1,0 +1,1427 @@
+[2026-02-18 12:33:43] ======================================================================
+[2026-02-18 12:33:43] 🚀 Starting project-aware dataset build
+[2026-02-18 12:33:43] ======================================================================
+[2026-02-18 12:33:43] 📂 Loading file reports...
+[2026-02-18 12:38:29] Loaded file reports: 526166
+[2026-02-18 12:38:29] 📂 Loading merge reports...
+[2026-02-18 12:38:33] Loaded merge reports: 81878
+[2026-02-18 12:38:33] Train projects: 715
+[2026-02-18 12:38:33] Test projects: 179
+[2026-02-18 12:38:33] Found 603 chunk files
+[2026-02-18 12:38:33] Processing ConflictingChunkReport_00000.json
+[2026-02-18 12:38:37] Processed 1000 chunks
+[2026-02-18 12:38:37] Processing ConflictingChunkReport_00001.json
+[2026-02-18 12:38:40] Processed 2000 chunks
+[2026-02-18 12:38:40] Processing ConflictingChunkReport_00002.json
+[2026-02-18 12:38:44] Processed 3000 chunks
+[2026-02-18 12:38:44] Processing ConflictingChunkReport_00003.json
+[2026-02-18 12:38:45] Wrote 1000 → train_part_0.json
+[2026-02-18 12:38:48] Processed 4000 chunks
+[2026-02-18 12:38:48] Processing ConflictingChunkReport_00004.json
+[2026-02-18 12:38:52] Processed 5000 chunks
+[2026-02-18 12:38:52] Processing ConflictingChunkReport_00005.json
+[2026-02-18 12:38:54] Processed 6000 chunks
+[2026-02-18 12:38:54] Processing ConflictingChunkReport_00006.json
+[2026-02-18 12:38:57] Wrote 1000 → train_part_1.json
+[2026-02-18 12:38:58] Processed 7000 chunks
+[2026-02-18 12:38:58] Processing ConflictingChunkReport_00007.json
+[2026-02-18 12:39:02] Processed 8000 chunks
+[2026-02-18 12:39:02] Processing ConflictingChunkReport_00008.json
+[2026-02-18 12:39:05] Processed 9000 chunks
+[2026-02-18 12:39:05] Processing ConflictingChunkReport_00009.json
+[2026-02-18 12:39:08] Processed 10000 chunks
+[2026-02-18 12:39:08] Processing ConflictingChunkReport_00010.json
+[2026-02-18 12:39:09] Wrote 1000 → train_part_2.json
+[2026-02-18 12:39:11] Processed 11000 chunks
+[2026-02-18 12:39:11] Processing ConflictingChunkReport_00011.json
+[2026-02-18 12:39:14] Processed 12000 chunks
+[2026-02-18 12:39:14] Processing ConflictingChunkReport_00012.json
+[2026-02-18 12:39:17] Processed 13000 chunks
+[2026-02-18 12:39:17] Processing ConflictingChunkReport_00013.json
+[2026-02-18 12:39:20] Wrote 1000 → train_part_3.json
+[2026-02-18 12:39:22] Processed 14000 chunks
+[2026-02-18 12:39:22] Processing ConflictingChunkReport_00014.json
+[2026-02-18 12:39:24] Wrote 1000 → test_part_0.json
+[2026-02-18 12:39:26] Processed 15000 chunks
+[2026-02-18 12:39:26] Processing ConflictingChunkReport_00015.json
+[2026-02-18 12:39:29] Processed 16000 chunks
+[2026-02-18 12:39:29] Processing ConflictingChunkReport_00016.json
+[2026-02-18 12:39:31] Wrote 1000 → train_part_4.json
+[2026-02-18 12:39:32] Processed 17000 chunks
+[2026-02-18 12:39:32] Processing ConflictingChunkReport_00017.json
+[2026-02-18 12:39:34] Processed 18000 chunks
+[2026-02-18 12:39:34] Processing ConflictingChunkReport_00018.json
+[2026-02-18 12:39:37] Processed 19000 chunks
+[2026-02-18 12:39:37] Processing ConflictingChunkReport_00019.json
+[2026-02-18 12:39:41] Processed 20000 chunks
+[2026-02-18 12:39:41] Processing ConflictingChunkReport_00020.json
+[2026-02-18 12:39:41] Wrote 1000 → train_part_5.json
+[2026-02-18 12:39:44] Processed 21000 chunks
+[2026-02-18 12:39:44] Processing ConflictingChunkReport_00021.json
+[2026-02-18 12:39:47] Processed 22000 chunks
+[2026-02-18 12:39:47] Processing ConflictingChunkReport_00022.json
+[2026-02-18 12:39:51] Processed 23000 chunks
+[2026-02-18 12:39:51] Processing ConflictingChunkReport_00023.json
+[2026-02-18 12:39:53] Wrote 1000 → train_part_6.json
+[2026-02-18 12:39:54] Processed 24000 chunks
+[2026-02-18 12:39:54] Processing ConflictingChunkReport_00024.json
+[2026-02-18 12:39:57] Processed 25000 chunks
+[2026-02-18 12:39:57] Processing ConflictingChunkReport_00025.json
+[2026-02-18 12:40:00] Processed 26000 chunks
+[2026-02-18 12:40:00] Processing ConflictingChunkReport_00026.json
+[2026-02-18 12:40:02] Processed 27000 chunks
+[2026-02-18 12:40:02] Processing ConflictingChunkReport_00027.json
+[2026-02-18 12:40:05] Processed 28000 chunks
+[2026-02-18 12:40:05] Processing ConflictingChunkReport_00028.json
+[2026-02-18 12:40:07] Wrote 1000 → train_part_7.json
+[2026-02-18 12:40:08] Processed 29000 chunks
+[2026-02-18 12:40:08] Processing ConflictingChunkReport_00029.json
+[2026-02-18 12:40:11] Processed 30000 chunks
+[2026-02-18 12:40:11] Processing ConflictingChunkReport_00030.json
+[2026-02-18 12:40:14] Processed 31000 chunks
+[2026-02-18 12:40:14] Processing ConflictingChunkReport_00031.json
+[2026-02-18 12:40:18] Processed 32000 chunks
+[2026-02-18 12:40:18] Processing ConflictingChunkReport_00032.json
+[2026-02-18 12:40:20] Wrote 1000 → train_part_8.json
+[2026-02-18 12:40:22] Processed 33000 chunks
+[2026-02-18 12:40:22] Processing ConflictingChunkReport_00033.json
+[2026-02-18 12:40:26] Processed 34000 chunks
+[2026-02-18 12:40:26] Processing ConflictingChunkReport_00034.json
+[2026-02-18 12:40:28] Processed 35000 chunks
+[2026-02-18 12:40:28] Processing ConflictingChunkReport_00035.json
+[2026-02-18 12:40:29] Processed 36000 chunks
+[2026-02-18 12:40:29] Processing ConflictingChunkReport_00036.json
+[2026-02-18 12:40:32] Processed 37000 chunks
+[2026-02-18 12:40:32] Processing ConflictingChunkReport_00037.json
+[2026-02-18 12:40:35] Wrote 1000 → train_part_9.json
+[2026-02-18 12:40:35] Processed 38000 chunks
+[2026-02-18 12:40:35] Processing ConflictingChunkReport_00038.json
+[2026-02-18 12:40:37] Wrote 1000 → test_part_1.json
+[2026-02-18 12:40:38] Processed 39000 chunks
+[2026-02-18 12:40:38] Processing ConflictingChunkReport_00039.json
+[2026-02-18 12:40:41] Processed 40000 chunks
+[2026-02-18 12:40:41] Processing ConflictingChunkReport_00040.json
+[2026-02-18 12:40:44] Processed 41000 chunks
+[2026-02-18 12:40:44] Processing ConflictingChunkReport_00041.json
+[2026-02-18 12:40:47] Processed 42000 chunks
+[2026-02-18 12:40:47] Processing ConflictingChunkReport_00042.json
+[2026-02-18 12:40:48] Wrote 1000 → train_part_10.json
+[2026-02-18 12:40:50] Processed 43000 chunks
+[2026-02-18 12:40:50] Processing ConflictingChunkReport_00043.json
+[2026-02-18 12:40:54] Processed 44000 chunks
+[2026-02-18 12:40:54] Processing ConflictingChunkReport_00044.json
+[2026-02-18 12:40:57] Processed 45000 chunks
+[2026-02-18 12:40:57] Processing ConflictingChunkReport_00045.json
+[2026-02-18 12:41:00] Processed 46000 chunks
+[2026-02-18 12:41:00] Processing ConflictingChunkReport_00046.json
+[2026-02-18 12:41:01] Wrote 1000 → train_part_11.json
+[2026-02-18 12:41:04] Processed 47000 chunks
+[2026-02-18 12:41:04] Processing ConflictingChunkReport_00047.json
+[2026-02-18 12:41:07] Processed 48000 chunks
+[2026-02-18 12:41:07] Processing ConflictingChunkReport_00048.json
+[2026-02-18 12:41:10] Processed 49000 chunks
+[2026-02-18 12:41:10] Processing ConflictingChunkReport_00049.json
+[2026-02-18 12:41:13] Processed 50000 chunks
+[2026-02-18 12:41:13] Processing ConflictingChunkReport_00050.json
+[2026-02-18 12:41:14] Wrote 1000 → train_part_12.json
+[2026-02-18 12:41:16] Processed 51000 chunks
+[2026-02-18 12:41:16] Processing ConflictingChunkReport_00051.json
+[2026-02-18 12:41:19] Processed 52000 chunks
+[2026-02-18 12:41:19] Processing ConflictingChunkReport_00052.json
+[2026-02-18 12:41:23] Wrote 1000 → test_part_2.json
+[2026-02-18 12:41:24] Processed 53000 chunks
+[2026-02-18 12:41:24] Processing ConflictingChunkReport_00053.json
+[2026-02-18 12:41:27] Processed 54000 chunks
+[2026-02-18 12:41:27] Processing ConflictingChunkReport_00054.json
+[2026-02-18 12:41:28] Wrote 1000 → train_part_13.json
+[2026-02-18 12:41:30] Processed 55000 chunks
+[2026-02-18 12:41:30] Processing ConflictingChunkReport_00055.json
+[2026-02-18 12:41:34] Processed 56000 chunks
+[2026-02-18 12:41:34] Processing ConflictingChunkReport_00056.json
+[2026-02-18 12:41:37] Processed 57000 chunks
+[2026-02-18 12:41:37] Processing ConflictingChunkReport_00057.json
+[2026-02-18 12:41:40] Wrote 1000 → train_part_14.json
+[2026-02-18 12:41:41] Processed 58000 chunks
+[2026-02-18 12:41:41] Processing ConflictingChunkReport_00058.json
+[2026-02-18 12:41:44] Processed 59000 chunks
+[2026-02-18 12:41:44] Processing ConflictingChunkReport_00059.json
+[2026-02-18 12:41:48] Processed 60000 chunks
+[2026-02-18 12:41:48] Processing ConflictingChunkReport_00060.json
+[2026-02-18 12:41:51] Processed 61000 chunks
+[2026-02-18 12:41:51] Processing ConflictingChunkReport_00061.json
+[2026-02-18 12:41:52] Wrote 1000 → train_part_15.json
+[2026-02-18 12:41:54] Processed 62000 chunks
+[2026-02-18 12:41:54] Processing ConflictingChunkReport_00062.json
+[2026-02-18 12:41:58] Processed 63000 chunks
+[2026-02-18 12:41:58] Processing ConflictingChunkReport_00063.json
+[2026-02-18 12:42:01] Processed 64000 chunks
+[2026-02-18 12:42:01] Processing ConflictingChunkReport_00064.json
+[2026-02-18 12:42:04] Processed 65000 chunks
+[2026-02-18 12:42:04] Processing ConflictingChunkReport_00065.json
+[2026-02-18 12:42:04] Wrote 1000 → train_part_16.json
+[2026-02-18 12:42:07] Wrote 1000 → test_part_3.json
+[2026-02-18 12:42:07] Processed 66000 chunks
+[2026-02-18 12:42:07] Processing ConflictingChunkReport_00066.json
+[2026-02-18 12:42:10] Processed 67000 chunks
+[2026-02-18 12:42:10] Processing ConflictingChunkReport_00067.json
+[2026-02-18 12:42:13] Processed 68000 chunks
+[2026-02-18 12:42:13] Processing ConflictingChunkReport_00068.json
+[2026-02-18 12:42:17] Wrote 1000 → train_part_17.json
+[2026-02-18 12:42:17] Processed 69000 chunks
+[2026-02-18 12:42:17] Processing ConflictingChunkReport_00069.json
+[2026-02-18 12:42:20] Processed 70000 chunks
+[2026-02-18 12:42:20] Processing ConflictingChunkReport_00070.json
+[2026-02-18 12:42:23] Processed 71000 chunks
+[2026-02-18 12:42:23] Processing ConflictingChunkReport_00071.json
+[2026-02-18 12:42:26] Processed 72000 chunks
+[2026-02-18 12:42:26] Processing ConflictingChunkReport_00072.json
+[2026-02-18 12:42:28] Wrote 1000 → train_part_18.json
+[2026-02-18 12:42:30] Processed 73000 chunks
+[2026-02-18 12:42:30] Processing ConflictingChunkReport_00073.json
+[2026-02-18 12:42:32] Processed 74000 chunks
+[2026-02-18 12:42:32] Processing ConflictingChunkReport_00074.json
+[2026-02-18 12:42:36] Processed 75000 chunks
+[2026-02-18 12:42:36] Processing ConflictingChunkReport_00075.json
+[2026-02-18 12:42:39] Processed 76000 chunks
+[2026-02-18 12:42:39] Processing ConflictingChunkReport_00076.json
+[2026-02-18 12:42:39] Wrote 1000 → train_part_19.json
+[2026-02-18 12:42:43] Processed 77000 chunks
+[2026-02-18 12:42:43] Processing ConflictingChunkReport_00077.json
+[2026-02-18 12:42:46] Processed 78000 chunks
+[2026-02-18 12:42:46] Processing ConflictingChunkReport_00078.json
+[2026-02-18 12:42:50] Processed 79000 chunks
+[2026-02-18 12:42:50] Processing ConflictingChunkReport_00079.json
+[2026-02-18 12:42:51] Wrote 1000 → train_part_20.json
+[2026-02-18 12:42:53] Processed 80000 chunks
+[2026-02-18 12:42:53] Processing ConflictingChunkReport_00080.json
+[2026-02-18 12:42:57] Processed 81000 chunks
+[2026-02-18 12:42:57] Processing ConflictingChunkReport_00081.json
+[2026-02-18 12:43:00] Processed 82000 chunks
+[2026-02-18 12:43:00] Processing ConflictingChunkReport_00082.json
+[2026-02-18 12:43:01] Wrote 1000 → test_part_4.json
+[2026-02-18 12:43:02] Wrote 1000 → train_part_21.json
+[2026-02-18 12:43:04] Processed 83000 chunks
+[2026-02-18 12:43:04] Processing ConflictingChunkReport_00083.json
+[2026-02-18 12:43:07] Processed 84000 chunks
+[2026-02-18 12:43:07] Processing ConflictingChunkReport_00084.json
+[2026-02-18 12:43:11] Processed 85000 chunks
+[2026-02-18 12:43:11] Processing ConflictingChunkReport_00085.json
+[2026-02-18 12:43:14] Processed 86000 chunks
+[2026-02-18 12:43:14] Processing ConflictingChunkReport_00086.json
+[2026-02-18 12:43:15] Wrote 1000 → train_part_22.json
+[2026-02-18 12:43:17] Processed 87000 chunks
+[2026-02-18 12:43:17] Processing ConflictingChunkReport_00087.json
+[2026-02-18 12:43:21] Processed 88000 chunks
+[2026-02-18 12:43:21] Processing ConflictingChunkReport_00088.json
+[2026-02-18 12:43:25] Processed 89000 chunks
+[2026-02-18 12:43:25] Processing ConflictingChunkReport_00089.json
+[2026-02-18 12:43:28] Processed 90000 chunks
+[2026-02-18 12:43:28] Processing ConflictingChunkReport_00090.json
+[2026-02-18 12:43:28] Wrote 1000 → train_part_23.json
+[2026-02-18 12:43:31] Processed 91000 chunks
+[2026-02-18 12:43:31] Processing ConflictingChunkReport_00091.json
+[2026-02-18 12:43:34] Processed 92000 chunks
+[2026-02-18 12:43:34] Processing ConflictingChunkReport_00092.json
+[2026-02-18 12:43:37] Processed 93000 chunks
+[2026-02-18 12:43:37] Processing ConflictingChunkReport_00093.json
+[2026-02-18 12:43:40] Wrote 1000 → train_part_24.json
+[2026-02-18 12:43:40] Processed 94000 chunks
+[2026-02-18 12:43:40] Processing ConflictingChunkReport_00094.json
+[2026-02-18 12:43:44] Processed 95000 chunks
+[2026-02-18 12:43:44] Processing ConflictingChunkReport_00095.json
+[2026-02-18 12:43:45] Wrote 1000 → test_part_5.json
+[2026-02-18 12:43:48] Processed 96000 chunks
+[2026-02-18 12:43:48] Processing ConflictingChunkReport_00096.json
+[2026-02-18 12:43:51] Processed 97000 chunks
+[2026-02-18 12:43:51] Processing ConflictingChunkReport_00097.json
+[2026-02-18 12:43:52] Wrote 1000 → train_part_25.json
+[2026-02-18 12:43:55] Processed 98000 chunks
+[2026-02-18 12:43:55] Processing ConflictingChunkReport_00098.json
+[2026-02-18 12:44:00] Processed 99000 chunks
+[2026-02-18 12:44:00] Processing ConflictingChunkReport_00099.json
+[2026-02-18 12:44:03] Processed 100000 chunks
+[2026-02-18 12:44:03] Processing ConflictingChunkReport_00100.json
+[2026-02-18 12:44:03] Wrote 1000 → train_part_26.json
+[2026-02-18 12:44:06] Processed 101000 chunks
+[2026-02-18 12:44:06] Processing ConflictingChunkReport_00101.json
+[2026-02-18 12:44:10] Processed 102000 chunks
+[2026-02-18 12:44:10] Processing ConflictingChunkReport_00102.json
+[2026-02-18 12:44:13] Processed 103000 chunks
+[2026-02-18 12:44:13] Processing ConflictingChunkReport_00103.json
+[2026-02-18 12:44:15] Wrote 1000 → train_part_27.json
+[2026-02-18 12:44:16] Processed 104000 chunks
+[2026-02-18 12:44:16] Processing ConflictingChunkReport_00104.json
+[2026-02-18 12:44:19] Processed 105000 chunks
+[2026-02-18 12:44:19] Processing ConflictingChunkReport_00105.json
+[2026-02-18 12:44:23] Processed 106000 chunks
+[2026-02-18 12:44:23] Processing ConflictingChunkReport_00106.json
+[2026-02-18 12:44:23] Wrote 1000 → test_part_6.json
+[2026-02-18 12:44:26] Processed 107000 chunks
+[2026-02-18 12:44:27] Processing ConflictingChunkReport_00107.json
+[2026-02-18 12:44:27] Wrote 1000 → train_part_28.json
+[2026-02-18 12:44:31] Processed 108000 chunks
+[2026-02-18 12:44:31] Processing ConflictingChunkReport_00108.json
+[2026-02-18 12:44:34] Processed 109000 chunks
+[2026-02-18 12:44:34] Processing ConflictingChunkReport_00109.json
+[2026-02-18 12:44:37] Processed 110000 chunks
+[2026-02-18 12:44:37] Processing ConflictingChunkReport_00110.json
+[2026-02-18 12:44:40] Wrote 1000 → train_part_29.json
+[2026-02-18 12:44:41] Processed 111000 chunks
+[2026-02-18 12:44:41] Processing ConflictingChunkReport_00111.json
+[2026-02-18 12:44:44] Processed 112000 chunks
+[2026-02-18 12:44:44] Processing ConflictingChunkReport_00112.json
+[2026-02-18 12:44:47] Processed 113000 chunks
+[2026-02-18 12:44:47] Processing ConflictingChunkReport_00113.json
+[2026-02-18 12:44:50] Processed 114000 chunks
+[2026-02-18 12:44:50] Processing ConflictingChunkReport_00114.json
+[2026-02-18 12:44:52] Wrote 1000 → train_part_30.json
+[2026-02-18 12:44:54] Processed 115000 chunks
+[2026-02-18 12:44:54] Processing ConflictingChunkReport_00115.json
+[2026-02-18 12:44:57] Processed 116000 chunks
+[2026-02-18 12:44:57] Processing ConflictingChunkReport_00116.json
+[2026-02-18 12:45:00] Processed 117000 chunks
+[2026-02-18 12:45:00] Processing ConflictingChunkReport_00117.json
+[2026-02-18 12:45:02] Wrote 1000 → test_part_7.json
+[2026-02-18 12:45:03] Processed 118000 chunks
+[2026-02-18 12:45:03] Processing ConflictingChunkReport_00118.json
+[2026-02-18 12:45:04] Wrote 1000 → train_part_31.json
+[2026-02-18 12:45:07] Processed 119000 chunks
+[2026-02-18 12:45:07] Processing ConflictingChunkReport_00119.json
+[2026-02-18 12:45:10] Processed 120000 chunks
+[2026-02-18 12:45:10] Processing ConflictingChunkReport_00120.json
+[2026-02-18 12:45:13] Processed 121000 chunks
+[2026-02-18 12:45:13] Processing ConflictingChunkReport_00121.json
+[2026-02-18 12:45:16] Wrote 1000 → train_part_32.json
+[2026-02-18 12:45:17] Processed 122000 chunks
+[2026-02-18 12:45:17] Processing ConflictingChunkReport_00122.json
+[2026-02-18 12:45:20] Processed 123000 chunks
+[2026-02-18 12:45:20] Processing ConflictingChunkReport_00123.json
+[2026-02-18 12:45:24] Processed 124000 chunks
+[2026-02-18 12:45:24] Processing ConflictingChunkReport_00124.json
+[2026-02-18 12:45:27] Processed 125000 chunks
+[2026-02-18 12:45:27] Processing ConflictingChunkReport_00125.json
+[2026-02-18 12:45:27] Wrote 1000 → train_part_33.json
+[2026-02-18 12:45:30] Processed 126000 chunks
+[2026-02-18 12:45:30] Processing ConflictingChunkReport_00126.json
+[2026-02-18 12:45:33] Processed 127000 chunks
+[2026-02-18 12:45:33] Processing ConflictingChunkReport_00127.json
+[2026-02-18 12:45:36] Processed 128000 chunks
+[2026-02-18 12:45:36] Processing ConflictingChunkReport_00128.json
+[2026-02-18 12:45:38] Wrote 1000 → train_part_34.json
+[2026-02-18 12:45:39] Processed 129000 chunks
+[2026-02-18 12:45:39] Processing ConflictingChunkReport_00129.json
+[2026-02-18 12:45:43] Processed 130000 chunks
+[2026-02-18 12:45:43] Processing ConflictingChunkReport_00130.json
+[2026-02-18 12:45:46] Processed 131000 chunks
+[2026-02-18 12:45:46] Processing ConflictingChunkReport_00131.json
+[2026-02-18 12:45:49] Processed 132000 chunks
+[2026-02-18 12:45:49] Processing ConflictingChunkReport_00132.json
+[2026-02-18 12:45:50] Wrote 1000 → test_part_8.json
+[2026-02-18 12:45:51] Wrote 1000 → train_part_35.json
+[2026-02-18 12:45:52] Processed 133000 chunks
+[2026-02-18 12:45:52] Processing ConflictingChunkReport_00133.json
+[2026-02-18 12:45:56] Processed 134000 chunks
+[2026-02-18 12:45:56] Processing ConflictingChunkReport_00134.json
+[2026-02-18 12:45:59] Processed 135000 chunks
+[2026-02-18 12:45:59] Processing ConflictingChunkReport_00135.json
+[2026-02-18 12:46:02] Wrote 1000 → train_part_36.json
+[2026-02-18 12:46:02] Processed 136000 chunks
+[2026-02-18 12:46:02] Processing ConflictingChunkReport_00136.json
+[2026-02-18 12:46:06] Processed 137000 chunks
+[2026-02-18 12:46:06] Processing ConflictingChunkReport_00137.json
+[2026-02-18 12:46:08] Processed 138000 chunks
+[2026-02-18 12:46:08] Processing ConflictingChunkReport_00138.json
+[2026-02-18 12:46:12] Processed 139000 chunks
+[2026-02-18 12:46:12] Processing ConflictingChunkReport_00139.json
+[2026-02-18 12:46:14] Wrote 1000 → train_part_37.json
+[2026-02-18 12:46:15] Processed 140000 chunks
+[2026-02-18 12:46:15] Processing ConflictingChunkReport_00140.json
+[2026-02-18 12:46:18] Processed 141000 chunks
+[2026-02-18 12:46:18] Processing ConflictingChunkReport_00141.json
+[2026-02-18 12:46:20] Processed 142000 chunks
+[2026-02-18 12:46:20] Processing ConflictingChunkReport_00142.json
+[2026-02-18 12:46:24] Processed 143000 chunks
+[2026-02-18 12:46:24] Processing ConflictingChunkReport_00143.json
+[2026-02-18 12:46:26] Wrote 1000 → train_part_38.json
+[2026-02-18 12:46:27] Processed 144000 chunks
+[2026-02-18 12:46:27] Processing ConflictingChunkReport_00144.json
+[2026-02-18 12:46:29] Processed 145000 chunks
+[2026-02-18 12:46:29] Processing ConflictingChunkReport_00145.json
+[2026-02-18 12:46:32] Processed 146000 chunks
+[2026-02-18 12:46:32] Processing ConflictingChunkReport_00146.json
+[2026-02-18 12:46:35] Wrote 1000 → train_part_39.json
+[2026-02-18 12:46:36] Processed 147000 chunks
+[2026-02-18 12:46:36] Processing ConflictingChunkReport_00147.json
+[2026-02-18 12:46:39] Processed 148000 chunks
+[2026-02-18 12:46:39] Processing ConflictingChunkReport_00148.json
+[2026-02-18 12:46:42] Processed 149000 chunks
+[2026-02-18 12:46:42] Processing ConflictingChunkReport_00149.json
+[2026-02-18 12:46:45] Processed 150000 chunks
+[2026-02-18 12:46:45] Processing ConflictingChunkReport_00150.json
+[2026-02-18 12:46:46] Wrote 1000 → train_part_40.json
+[2026-02-18 12:46:49] Processed 151000 chunks
+[2026-02-18 12:46:49] Processing ConflictingChunkReport_00151.json
+[2026-02-18 12:46:50] Wrote 1000 → test_part_9.json
+[2026-02-18 12:46:52] Processed 152000 chunks
+[2026-02-18 12:46:52] Processing ConflictingChunkReport_00152.json
+[2026-02-18 12:46:56] Processed 153000 chunks
+[2026-02-18 12:46:56] Processing ConflictingChunkReport_00153.json
+[2026-02-18 12:46:58] Wrote 1000 → train_part_41.json
+[2026-02-18 12:47:00] Processed 154000 chunks
+[2026-02-18 12:47:00] Processing ConflictingChunkReport_00154.json
+[2026-02-18 12:47:03] Processed 155000 chunks
+[2026-02-18 12:47:03] Processing ConflictingChunkReport_00155.json
+[2026-02-18 12:47:07] Processed 156000 chunks
+[2026-02-18 12:47:07] Processing ConflictingChunkReport_00156.json
+[2026-02-18 12:47:09] Wrote 1000 → train_part_42.json
+[2026-02-18 12:47:10] Processed 157000 chunks
+[2026-02-18 12:47:10] Processing ConflictingChunkReport_00157.json
+[2026-02-18 12:47:13] Processed 158000 chunks
+[2026-02-18 12:47:13] Processing ConflictingChunkReport_00158.json
+[2026-02-18 12:47:16] Processed 159000 chunks
+[2026-02-18 12:47:16] Processing ConflictingChunkReport_00159.json
+[2026-02-18 12:47:19] Processed 160000 chunks
+[2026-02-18 12:47:19] Processing ConflictingChunkReport_00160.json
+[2026-02-18 12:47:20] Wrote 1000 → train_part_43.json
+[2026-02-18 12:47:23] Processed 161000 chunks
+[2026-02-18 12:47:23] Processing ConflictingChunkReport_00161.json
+[2026-02-18 12:47:26] Processed 162000 chunks
+[2026-02-18 12:47:26] Processing ConflictingChunkReport_00162.json
+[2026-02-18 12:47:30] Processed 163000 chunks
+[2026-02-18 12:47:30] Processing ConflictingChunkReport_00163.json
+[2026-02-18 12:47:32] Wrote 1000 → train_part_44.json
+[2026-02-18 12:47:33] Processed 164000 chunks
+[2026-02-18 12:47:33] Processing ConflictingChunkReport_00164.json
+[2026-02-18 12:47:36] Processed 165000 chunks
+[2026-02-18 12:47:36] Processing ConflictingChunkReport_00165.json
+[2026-02-18 12:47:38] Wrote 1000 → test_part_10.json
+[2026-02-18 12:47:40] Processed 166000 chunks
+[2026-02-18 12:47:40] Processing ConflictingChunkReport_00166.json
+[2026-02-18 12:47:43] Processed 167000 chunks
+[2026-02-18 12:47:43] Processing ConflictingChunkReport_00167.json
+[2026-02-18 12:47:43] Wrote 1000 → train_part_45.json
+[2026-02-18 12:47:47] Processed 168000 chunks
+[2026-02-18 12:47:47] Processing ConflictingChunkReport_00168.json
+[2026-02-18 12:47:51] Processed 169000 chunks
+[2026-02-18 12:47:51] Processing ConflictingChunkReport_00169.json
+[2026-02-18 12:47:54] Processed 170000 chunks
+[2026-02-18 12:47:54] Processing ConflictingChunkReport_00170.json
+[2026-02-18 12:47:55] Wrote 1000 → train_part_46.json
+[2026-02-18 12:47:58] Processed 171000 chunks
+[2026-02-18 12:47:58] Processing ConflictingChunkReport_00171.json
+[2026-02-18 12:48:01] Processed 172000 chunks
+[2026-02-18 12:48:01] Processing ConflictingChunkReport_00172.json
+[2026-02-18 12:48:04] Processed 173000 chunks
+[2026-02-18 12:48:04] Processing ConflictingChunkReport_00173.json
+[2026-02-18 12:48:07] Processed 174000 chunks
+[2026-02-18 12:48:07] Processing ConflictingChunkReport_00174.json
+[2026-02-18 12:48:07] Wrote 1000 → train_part_47.json
+[2026-02-18 12:48:10] Processed 175000 chunks
+[2026-02-18 12:48:10] Processing ConflictingChunkReport_00175.json
+[2026-02-18 12:48:14] Processed 176000 chunks
+[2026-02-18 12:48:14] Processing ConflictingChunkReport_00176.json
+[2026-02-18 12:48:17] Wrote 1000 → train_part_48.json
+[2026-02-18 12:48:18] Processed 177000 chunks
+[2026-02-18 12:48:18] Processing ConflictingChunkReport_00177.json
+[2026-02-18 12:48:21] Processed 178000 chunks
+[2026-02-18 12:48:21] Processing ConflictingChunkReport_00178.json
+[2026-02-18 12:48:25] Processed 179000 chunks
+[2026-02-18 12:48:25] Processing ConflictingChunkReport_00179.json
+[2026-02-18 12:48:29] Processed 180000 chunks
+[2026-02-18 12:48:29] Processing ConflictingChunkReport_00180.json
+[2026-02-18 12:48:29] Wrote 1000 → train_part_49.json
+[2026-02-18 12:48:32] Processed 181000 chunks
+[2026-02-18 12:48:32] Processing ConflictingChunkReport_00181.json
+[2026-02-18 12:48:35] Processed 182000 chunks
+[2026-02-18 12:48:35] Processing ConflictingChunkReport_00182.json
+[2026-02-18 12:48:39] Processed 183000 chunks
+[2026-02-18 12:48:39] Processing ConflictingChunkReport_00183.json
+[2026-02-18 12:48:39] Wrote 1000 → test_part_11.json
+[2026-02-18 12:48:40] Wrote 1000 → train_part_50.json
+[2026-02-18 12:48:43] Processed 184000 chunks
+[2026-02-18 12:48:43] Processing ConflictingChunkReport_00184.json
+[2026-02-18 12:48:47] Processed 185000 chunks
+[2026-02-18 12:48:47] Processing ConflictingChunkReport_00185.json
+[2026-02-18 12:48:50] Processed 186000 chunks
+[2026-02-18 12:48:50] Processing ConflictingChunkReport_00186.json
+[2026-02-18 12:48:51] Wrote 1000 → train_part_51.json
+[2026-02-18 12:48:54] Processed 187000 chunks
+[2026-02-18 12:48:54] Processing ConflictingChunkReport_00187.json
+[2026-02-18 12:48:57] Processed 188000 chunks
+[2026-02-18 12:48:57] Processing ConflictingChunkReport_00188.json
+[2026-02-18 12:49:01] Processed 189000 chunks
+[2026-02-18 12:49:01] Processing ConflictingChunkReport_00189.json
+[2026-02-18 12:49:04] Wrote 1000 → train_part_52.json
+[2026-02-18 12:49:04] Processed 190000 chunks
+[2026-02-18 12:49:04] Processing ConflictingChunkReport_00190.json
+[2026-02-18 12:49:07] Processed 191000 chunks
+[2026-02-18 12:49:07] Processing ConflictingChunkReport_00191.json
+[2026-02-18 12:49:10] Processed 192000 chunks
+[2026-02-18 12:49:10] Processing ConflictingChunkReport_00192.json
+[2026-02-18 12:49:13] Processed 193000 chunks
+[2026-02-18 12:49:13] Processing ConflictingChunkReport_00193.json
+[2026-02-18 12:49:16] Processed 194000 chunks
+[2026-02-18 12:49:16] Processing ConflictingChunkReport_00194.json
+[2026-02-18 12:49:17] Wrote 1000 → train_part_53.json
+[2026-02-18 12:49:19] Processed 195000 chunks
+[2026-02-18 12:49:19] Processing ConflictingChunkReport_00195.json
+[2026-02-18 12:49:22] Wrote 1000 → test_part_12.json
+[2026-02-18 12:49:23] Processed 196000 chunks
+[2026-02-18 12:49:23] Processing ConflictingChunkReport_00196.json
+[2026-02-18 12:49:27] Processed 197000 chunks
+[2026-02-18 12:49:27] Processing ConflictingChunkReport_00197.json
+[2026-02-18 12:49:27] Wrote 1000 → train_part_54.json
+[2026-02-18 12:49:30] Processed 198000 chunks
+[2026-02-18 12:49:30] Processing ConflictingChunkReport_00198.json
+[2026-02-18 12:49:33] Processed 199000 chunks
+[2026-02-18 12:49:33] Processing ConflictingChunkReport_00199.json
+[2026-02-18 12:49:37] Processed 200000 chunks
+[2026-02-18 12:49:37] Processing ConflictingChunkReport_00200.json
+[2026-02-18 12:49:39] Wrote 1000 → train_part_55.json
+[2026-02-18 12:49:40] Processed 201000 chunks
+[2026-02-18 12:49:40] Processing ConflictingChunkReport_00201.json
+[2026-02-18 12:49:43] Processed 202000 chunks
+[2026-02-18 12:49:43] Processing ConflictingChunkReport_00202.json
+[2026-02-18 12:49:45] Processed 203000 chunks
+[2026-02-18 12:49:45] Processing ConflictingChunkReport_00203.json
+[2026-02-18 12:49:48] Processed 204000 chunks
+[2026-02-18 12:49:48] Processing ConflictingChunkReport_00204.json
+[2026-02-18 12:49:49] Wrote 1000 → train_part_56.json
+[2026-02-18 12:49:51] Processed 205000 chunks
+[2026-02-18 12:49:51] Processing ConflictingChunkReport_00205.json
+[2026-02-18 12:49:53] Processed 206000 chunks
+[2026-02-18 12:49:53] Processing ConflictingChunkReport_00206.json
+[2026-02-18 12:49:56] Processed 207000 chunks
+[2026-02-18 12:49:56] Processing ConflictingChunkReport_00207.json
+[2026-02-18 12:49:59] Processed 208000 chunks
+[2026-02-18 12:49:59] Processing ConflictingChunkReport_00208.json
+[2026-02-18 12:50:01] Wrote 1000 → train_part_57.json
+[2026-02-18 12:50:02] Processed 209000 chunks
+[2026-02-18 12:50:02] Processing ConflictingChunkReport_00209.json
+[2026-02-18 12:50:05] Processed 210000 chunks
+[2026-02-18 12:50:05] Processing ConflictingChunkReport_00210.json
+[2026-02-18 12:50:08] Processed 211000 chunks
+[2026-02-18 12:50:08] Processing ConflictingChunkReport_00211.json
+[2026-02-18 12:50:11] Processed 212000 chunks
+[2026-02-18 12:50:11] Processing ConflictingChunkReport_00212.json
+[2026-02-18 12:50:13] Wrote 1000 → train_part_58.json
+[2026-02-18 12:50:14] Processed 213000 chunks
+[2026-02-18 12:50:14] Processing ConflictingChunkReport_00213.json
+[2026-02-18 12:50:16] Wrote 1000 → test_part_13.json
+[2026-02-18 12:50:16] Processed 214000 chunks
+[2026-02-18 12:50:16] Processing ConflictingChunkReport_00214.json
+[2026-02-18 12:50:19] Processed 215000 chunks
+[2026-02-18 12:50:19] Processing ConflictingChunkReport_00215.json
+[2026-02-18 12:50:22] Processed 216000 chunks
+[2026-02-18 12:50:22] Processing ConflictingChunkReport_00216.json
+[2026-02-18 12:50:25] Wrote 1000 → train_part_59.json
+[2026-02-18 12:50:26] Processed 217000 chunks
+[2026-02-18 12:50:26] Processing ConflictingChunkReport_00217.json
+[2026-02-18 12:50:28] Processed 218000 chunks
+[2026-02-18 12:50:28] Processing ConflictingChunkReport_00218.json
+[2026-02-18 12:50:31] Processed 219000 chunks
+[2026-02-18 12:50:31] Processing ConflictingChunkReport_00219.json
+[2026-02-18 12:50:34] Processed 220000 chunks
+[2026-02-18 12:50:34] Processing ConflictingChunkReport_00220.json
+[2026-02-18 12:50:36] Wrote 1000 → train_part_60.json
+[2026-02-18 12:50:37] Processed 221000 chunks
+[2026-02-18 12:50:37] Processing ConflictingChunkReport_00221.json
+[2026-02-18 12:50:40] Processed 222000 chunks
+[2026-02-18 12:50:40] Processing ConflictingChunkReport_00222.json
+[2026-02-18 12:50:43] Processed 223000 chunks
+[2026-02-18 12:50:43] Processing ConflictingChunkReport_00223.json
+[2026-02-18 12:50:46] Processed 224000 chunks
+[2026-02-18 12:50:46] Processing ConflictingChunkReport_00224.json
+[2026-02-18 12:50:47] Wrote 1000 → train_part_61.json
+[2026-02-18 12:50:49] Processed 225000 chunks
+[2026-02-18 12:50:49] Processing ConflictingChunkReport_00225.json
+[2026-02-18 12:50:52] Processed 226000 chunks
+[2026-02-18 12:50:52] Processing ConflictingChunkReport_00226.json
+[2026-02-18 12:50:54] Wrote 1000 → test_part_14.json
+[2026-02-18 12:50:54] Processed 227000 chunks
+[2026-02-18 12:50:54] Processing ConflictingChunkReport_00227.json
+[2026-02-18 12:50:57] Processed 228000 chunks
+[2026-02-18 12:50:57] Processing ConflictingChunkReport_00228.json
+[2026-02-18 12:50:59] Wrote 1000 → train_part_62.json
+[2026-02-18 12:51:01] Processed 229000 chunks
+[2026-02-18 12:51:01] Processing ConflictingChunkReport_00229.json
+[2026-02-18 12:51:04] Processed 230000 chunks
+[2026-02-18 12:51:04] Processing ConflictingChunkReport_00230.json
+[2026-02-18 12:51:06] Processed 231000 chunks
+[2026-02-18 12:51:06] Processing ConflictingChunkReport_00231.json
+[2026-02-18 12:51:09] Processed 232000 chunks
+[2026-02-18 12:51:09] Processing ConflictingChunkReport_00232.json
+[2026-02-18 12:51:11] Wrote 1000 → train_part_63.json
+[2026-02-18 12:51:13] Processed 233000 chunks
+[2026-02-18 12:51:13] Processing ConflictingChunkReport_00233.json
+[2026-02-18 12:51:15] Processed 234000 chunks
+[2026-02-18 12:51:15] Processing ConflictingChunkReport_00234.json
+[2026-02-18 12:51:18] Processed 235000 chunks
+[2026-02-18 12:51:18] Processing ConflictingChunkReport_00235.json
+[2026-02-18 12:51:20] Wrote 1000 → train_part_64.json
+[2026-02-18 12:51:21] Processed 236000 chunks
+[2026-02-18 12:51:21] Processing ConflictingChunkReport_00236.json
+[2026-02-18 12:51:23] Processed 237000 chunks
+[2026-02-18 12:51:23] Processing ConflictingChunkReport_00237.json
+[2026-02-18 12:51:27] Processed 238000 chunks
+[2026-02-18 12:51:27] Processing ConflictingChunkReport_00238.json
+[2026-02-18 12:51:29] Processed 239000 chunks
+[2026-02-18 12:51:29] Processing ConflictingChunkReport_00239.json
+[2026-02-18 12:51:31] Wrote 1000 → train_part_65.json
+[2026-02-18 12:51:32] Processed 240000 chunks
+[2026-02-18 12:51:32] Processing ConflictingChunkReport_00240.json
+[2026-02-18 12:51:35] Processed 241000 chunks
+[2026-02-18 12:51:35] Processing ConflictingChunkReport_00241.json
+[2026-02-18 12:51:38] Processed 242000 chunks
+[2026-02-18 12:51:38] Processing ConflictingChunkReport_00242.json
+[2026-02-18 12:51:40] Wrote 1000 → train_part_66.json
+[2026-02-18 12:51:42] Processed 243000 chunks
+[2026-02-18 12:51:42] Processing ConflictingChunkReport_00243.json
+[2026-02-18 12:51:45] Processed 244000 chunks
+[2026-02-18 12:51:45] Processing ConflictingChunkReport_00244.json
+[2026-02-18 12:51:48] Processed 245000 chunks
+[2026-02-18 12:51:48] Processing ConflictingChunkReport_00245.json
+[2026-02-18 12:51:48] Wrote 1000 → test_part_15.json
+[2026-02-18 12:51:51] Processed 246000 chunks
+[2026-02-18 12:51:51] Processing ConflictingChunkReport_00246.json
+[2026-02-18 12:51:52] Wrote 1000 → train_part_67.json
+[2026-02-18 12:51:53] Processed 247000 chunks
+[2026-02-18 12:51:53] Processing ConflictingChunkReport_00247.json
+[2026-02-18 12:51:57] Processed 248000 chunks
+[2026-02-18 12:51:57] Processing ConflictingChunkReport_00248.json
+[2026-02-18 12:51:59] Processed 249000 chunks
+[2026-02-18 12:51:59] Processing ConflictingChunkReport_00249.json
+[2026-02-18 12:52:01] Processed 250000 chunks
+[2026-02-18 12:52:01] Processing ConflictingChunkReport_00250.json
+[2026-02-18 12:52:04] Wrote 1000 → train_part_68.json
+[2026-02-18 12:52:05] Processed 251000 chunks
+[2026-02-18 12:52:05] Processing ConflictingChunkReport_00251.json
+[2026-02-18 12:52:07] Processed 252000 chunks
+[2026-02-18 12:52:07] Processing ConflictingChunkReport_00252.json
+[2026-02-18 12:52:10] Processed 253000 chunks
+[2026-02-18 12:52:10] Processing ConflictingChunkReport_00253.json
+[2026-02-18 12:52:13] Processed 254000 chunks
+[2026-02-18 12:52:13] Processing ConflictingChunkReport_00254.json
+[2026-02-18 12:52:15] Wrote 1000 → train_part_69.json
+[2026-02-18 12:52:15] Processed 255000 chunks
+[2026-02-18 12:52:15] Processing ConflictingChunkReport_00255.json
+[2026-02-18 12:52:18] Processed 256000 chunks
+[2026-02-18 12:52:18] Processing ConflictingChunkReport_00256.json
+[2026-02-18 12:52:21] Processed 257000 chunks
+[2026-02-18 12:52:21] Processing ConflictingChunkReport_00257.json
+[2026-02-18 12:52:24] Processed 258000 chunks
+[2026-02-18 12:52:24] Processing ConflictingChunkReport_00258.json
+[2026-02-18 12:52:27] Wrote 1000 → train_part_70.json
+[2026-02-18 12:52:27] Processed 259000 chunks
+[2026-02-18 12:52:27] Processing ConflictingChunkReport_00259.json
+[2026-02-18 12:52:30] Processed 260000 chunks
+[2026-02-18 12:52:30] Processing ConflictingChunkReport_00260.json
+[2026-02-18 12:52:32] Wrote 1000 → test_part_16.json
+[2026-02-18 12:52:34] Processed 261000 chunks
+[2026-02-18 12:52:34] Processing ConflictingChunkReport_00261.json
+[2026-02-18 12:52:37] Processed 262000 chunks
+[2026-02-18 12:52:37] Processing ConflictingChunkReport_00262.json
+[2026-02-18 12:52:38] Wrote 1000 → train_part_71.json
+[2026-02-18 12:52:40] Processed 263000 chunks
+[2026-02-18 12:52:40] Processing ConflictingChunkReport_00263.json
+[2026-02-18 12:52:43] Processed 264000 chunks
+[2026-02-18 12:52:43] Processing ConflictingChunkReport_00264.json
+[2026-02-18 12:52:46] Processed 265000 chunks
+[2026-02-18 12:52:46] Processing ConflictingChunkReport_00265.json
+[2026-02-18 12:52:47] Wrote 1000 → train_part_72.json
+[2026-02-18 12:52:49] Processed 266000 chunks
+[2026-02-18 12:52:49] Processing ConflictingChunkReport_00266.json
+[2026-02-18 12:52:51] Processed 267000 chunks
+[2026-02-18 12:52:51] Processing ConflictingChunkReport_00267.json
+[2026-02-18 12:52:54] Processed 268000 chunks
+[2026-02-18 12:52:54] Processing ConflictingChunkReport_00268.json
+[2026-02-18 12:52:56] Wrote 1000 → train_part_73.json
+[2026-02-18 12:52:56] Processed 269000 chunks
+[2026-02-18 12:52:56] Processing ConflictingChunkReport_00269.json
+[2026-02-18 12:52:58] Processed 270000 chunks
+[2026-02-18 12:52:58] Processing ConflictingChunkReport_00270.json
+[2026-02-18 12:53:00] Processed 271000 chunks
+[2026-02-18 12:53:00] Processing ConflictingChunkReport_00271.json
+[2026-02-18 12:53:01] Processed 272000 chunks
+[2026-02-18 12:53:01] Processing ConflictingChunkReport_00272.json
+[2026-02-18 12:53:04] Processed 273000 chunks
+[2026-02-18 12:53:04] Processing ConflictingChunkReport_00273.json
+[2026-02-18 12:53:06] Wrote 1000 → train_part_74.json
+[2026-02-18 12:53:07] Processed 274000 chunks
+[2026-02-18 12:53:07] Processing ConflictingChunkReport_00274.json
+[2026-02-18 12:53:10] Processed 275000 chunks
+[2026-02-18 12:53:10] Processing ConflictingChunkReport_00275.json
+[2026-02-18 12:53:14] Processed 276000 chunks
+[2026-02-18 12:53:14] Processing ConflictingChunkReport_00276.json
+[2026-02-18 12:53:16] Wrote 1000 → train_part_75.json
+[2026-02-18 12:53:18] Processed 277000 chunks
+[2026-02-18 12:53:18] Processing ConflictingChunkReport_00277.json
+[2026-02-18 12:53:22] Processed 278000 chunks
+[2026-02-18 12:53:22] Processing ConflictingChunkReport_00278.json
+[2026-02-18 12:53:26] Processed 279000 chunks
+[2026-02-18 12:53:26] Processing ConflictingChunkReport_00279.json
+[2026-02-18 12:53:29] Wrote 1000 → train_part_76.json
+[2026-02-18 12:53:29] Processed 280000 chunks
+[2026-02-18 12:53:29] Processing ConflictingChunkReport_00280.json
+[2026-02-18 12:53:33] Processed 281000 chunks
+[2026-02-18 12:53:33] Processing ConflictingChunkReport_00281.json
+[2026-02-18 12:53:35] Wrote 1000 → test_part_17.json
+[2026-02-18 12:53:36] Processed 282000 chunks
+[2026-02-18 12:53:36] Processing ConflictingChunkReport_00282.json
+[2026-02-18 12:53:39] Processed 283000 chunks
+[2026-02-18 12:53:39] Processing ConflictingChunkReport_00283.json
+[2026-02-18 12:53:41] Wrote 1000 → train_part_77.json
+[2026-02-18 12:53:42] Processed 284000 chunks
+[2026-02-18 12:53:42] Processing ConflictingChunkReport_00284.json
+[2026-02-18 12:53:46] Processed 285000 chunks
+[2026-02-18 12:53:46] Processing ConflictingChunkReport_00285.json
+[2026-02-18 12:53:49] Processed 286000 chunks
+[2026-02-18 12:53:49] Processing ConflictingChunkReport_00286.json
+[2026-02-18 12:53:52] Processed 287000 chunks
+[2026-02-18 12:53:52] Processing ConflictingChunkReport_00287.json
+[2026-02-18 12:53:53] Wrote 1000 → train_part_78.json
+[2026-02-18 12:53:56] Processed 288000 chunks
+[2026-02-18 12:53:56] Processing ConflictingChunkReport_00288.json
+[2026-02-18 12:53:59] Processed 289000 chunks
+[2026-02-18 12:53:59] Processing ConflictingChunkReport_00289.json
+[2026-02-18 12:54:02] Processed 290000 chunks
+[2026-02-18 12:54:02] Processing ConflictingChunkReport_00290.json
+[2026-02-18 12:54:05] Wrote 1000 → train_part_79.json
+[2026-02-18 12:54:06] Processed 291000 chunks
+[2026-02-18 12:54:06] Processing ConflictingChunkReport_00291.json
+[2026-02-18 12:54:10] Processed 292000 chunks
+[2026-02-18 12:54:10] Processing ConflictingChunkReport_00292.json
+[2026-02-18 12:54:13] Processed 293000 chunks
+[2026-02-18 12:54:13] Processing ConflictingChunkReport_00293.json
+[2026-02-18 12:54:17] Processed 294000 chunks
+[2026-02-18 12:54:17] Processing ConflictingChunkReport_00294.json
+[2026-02-18 12:54:17] Wrote 1000 → train_part_80.json
+[2026-02-18 12:54:18] Wrote 1000 → test_part_18.json
+[2026-02-18 12:54:20] Processed 295000 chunks
+[2026-02-18 12:54:20] Processing ConflictingChunkReport_00295.json
+[2026-02-18 12:54:22] Processed 296000 chunks
+[2026-02-18 12:54:22] Processing ConflictingChunkReport_00296.json
+[2026-02-18 12:54:25] Processed 297000 chunks
+[2026-02-18 12:54:25] Processing ConflictingChunkReport_00297.json
+[2026-02-18 12:54:28] Processed 298000 chunks
+[2026-02-18 12:54:28] Processing ConflictingChunkReport_00298.json
+[2026-02-18 12:54:30] Wrote 1000 → train_part_81.json
+[2026-02-18 12:54:32] Processed 299000 chunks
+[2026-02-18 12:54:32] Processing ConflictingChunkReport_00299.json
+[2026-02-18 12:54:36] Processed 300000 chunks
+[2026-02-18 12:54:36] Processing ConflictingChunkReport_00300.json
+[2026-02-18 12:54:39] Processed 301000 chunks
+[2026-02-18 12:54:39] Processing ConflictingChunkReport_00301.json
+[2026-02-18 12:54:41] Wrote 1000 → train_part_82.json
+[2026-02-18 12:54:43] Processed 302000 chunks
+[2026-02-18 12:54:43] Processing ConflictingChunkReport_00302.json
+[2026-02-18 12:54:46] Processed 303000 chunks
+[2026-02-18 12:54:46] Processing ConflictingChunkReport_00303.json
+[2026-02-18 12:54:50] Processed 304000 chunks
+[2026-02-18 12:54:50] Processing ConflictingChunkReport_00304.json
+[2026-02-18 12:54:52] Wrote 1000 → train_part_83.json
+[2026-02-18 12:54:53] Processed 305000 chunks
+[2026-02-18 12:54:53] Processing ConflictingChunkReport_00305.json
+[2026-02-18 12:54:57] Processed 306000 chunks
+[2026-02-18 12:54:57] Processing ConflictingChunkReport_00306.json
+[2026-02-18 12:55:00] Processed 307000 chunks
+[2026-02-18 12:55:00] Processing ConflictingChunkReport_00307.json
+[2026-02-18 12:55:03] Wrote 1000 → train_part_84.json
+[2026-02-18 12:55:04] Processed 308000 chunks
+[2026-02-18 12:55:04] Processing ConflictingChunkReport_00308.json
+[2026-02-18 12:55:08] Processed 309000 chunks
+[2026-02-18 12:55:08] Processing ConflictingChunkReport_00309.json
+[2026-02-18 12:55:12] Processed 310000 chunks
+[2026-02-18 12:55:12] Processing ConflictingChunkReport_00310.json
+[2026-02-18 12:55:14] Wrote 1000 → test_part_19.json
+[2026-02-18 12:55:14] Wrote 1000 → train_part_85.json
+[2026-02-18 12:55:16] Processed 311000 chunks
+[2026-02-18 12:55:16] Processing ConflictingChunkReport_00311.json
+[2026-02-18 12:55:20] Processed 312000 chunks
+[2026-02-18 12:55:20] Processing ConflictingChunkReport_00312.json
+[2026-02-18 12:55:24] Processed 313000 chunks
+[2026-02-18 12:55:24] Processing ConflictingChunkReport_00313.json
+[2026-02-18 12:55:26] Wrote 1000 → train_part_86.json
+[2026-02-18 12:55:27] Processed 314000 chunks
+[2026-02-18 12:55:27] Processing ConflictingChunkReport_00314.json
+[2026-02-18 12:55:30] Processed 315000 chunks
+[2026-02-18 12:55:30] Processing ConflictingChunkReport_00315.json
+[2026-02-18 12:55:34] Processed 316000 chunks
+[2026-02-18 12:55:34] Processing ConflictingChunkReport_00316.json
+[2026-02-18 12:55:37] Processed 317000 chunks
+[2026-02-18 12:55:37] Processing ConflictingChunkReport_00317.json
+[2026-02-18 12:55:39] Wrote 1000 → train_part_87.json
+[2026-02-18 12:55:42] Processed 318000 chunks
+[2026-02-18 12:55:42] Processing ConflictingChunkReport_00318.json
+[2026-02-18 12:55:45] Processed 319000 chunks
+[2026-02-18 12:55:45] Processing ConflictingChunkReport_00319.json
+[2026-02-18 12:55:49] Processed 320000 chunks
+[2026-02-18 12:55:49] Processing ConflictingChunkReport_00320.json
+[2026-02-18 12:55:52] Processed 321000 chunks
+[2026-02-18 12:55:52] Processing ConflictingChunkReport_00321.json
+[2026-02-18 12:55:53] Wrote 1000 → train_part_88.json
+[2026-02-18 12:55:55] Processed 322000 chunks
+[2026-02-18 12:55:55] Processing ConflictingChunkReport_00322.json
+[2026-02-18 12:55:59] Processed 323000 chunks
+[2026-02-18 12:55:59] Processing ConflictingChunkReport_00323.json
+[2026-02-18 12:56:02] Processed 324000 chunks
+[2026-02-18 12:56:02] Processing ConflictingChunkReport_00324.json
+[2026-02-18 12:56:05] Processed 325000 chunks
+[2026-02-18 12:56:05] Processing ConflictingChunkReport_00325.json
+[2026-02-18 12:56:05] Wrote 1000 → test_part_20.json
+[2026-02-18 12:56:06] Wrote 1000 → train_part_89.json
+[2026-02-18 12:56:09] Processed 326000 chunks
+[2026-02-18 12:56:09] Processing ConflictingChunkReport_00326.json
+[2026-02-18 12:56:12] Processed 327000 chunks
+[2026-02-18 12:56:12] Processing ConflictingChunkReport_00327.json
+[2026-02-18 12:56:15] Processed 328000 chunks
+[2026-02-18 12:56:15] Processing ConflictingChunkReport_00328.json
+[2026-02-18 12:56:19] Wrote 1000 → train_part_90.json
+[2026-02-18 12:56:19] Processed 329000 chunks
+[2026-02-18 12:56:19] Processing ConflictingChunkReport_00329.json
+[2026-02-18 12:56:23] Processed 330000 chunks
+[2026-02-18 12:56:23] Processing ConflictingChunkReport_00330.json
+[2026-02-18 12:56:26] Processed 331000 chunks
+[2026-02-18 12:56:26] Processing ConflictingChunkReport_00331.json
+[2026-02-18 12:56:29] Processed 332000 chunks
+[2026-02-18 12:56:29] Processing ConflictingChunkReport_00332.json
+[2026-02-18 12:56:30] Wrote 1000 → train_part_91.json
+[2026-02-18 12:56:32] Processed 333000 chunks
+[2026-02-18 12:56:32] Processing ConflictingChunkReport_00333.json
+[2026-02-18 12:56:35] Processed 334000 chunks
+[2026-02-18 12:56:35] Processing ConflictingChunkReport_00334.json
+[2026-02-18 12:56:37] Processed 335000 chunks
+[2026-02-18 12:56:37] Processing ConflictingChunkReport_00335.json
+[2026-02-18 12:56:41] Wrote 1000 → train_part_92.json
+[2026-02-18 12:56:41] Processed 336000 chunks
+[2026-02-18 12:56:41] Processing ConflictingChunkReport_00336.json
+[2026-02-18 12:56:45] Processed 337000 chunks
+[2026-02-18 12:56:45] Processing ConflictingChunkReport_00337.json
+[2026-02-18 12:56:49] Processed 338000 chunks
+[2026-02-18 12:56:49] Processing ConflictingChunkReport_00338.json
+[2026-02-18 12:56:52] Wrote 1000 → train_part_93.json
+[2026-02-18 12:56:53] Processed 339000 chunks
+[2026-02-18 12:56:53] Processing ConflictingChunkReport_00339.json
+[2026-02-18 12:56:57] Processed 340000 chunks
+[2026-02-18 12:56:57] Processing ConflictingChunkReport_00340.json
+[2026-02-18 12:56:59] Wrote 1000 → test_part_21.json
+[2026-02-18 12:57:01] Processed 341000 chunks
+[2026-02-18 12:57:01] Processing ConflictingChunkReport_00341.json
+[2026-02-18 12:57:02] Wrote 1000 → train_part_94.json
+[2026-02-18 12:57:04] Processed 342000 chunks
+[2026-02-18 12:57:04] Processing ConflictingChunkReport_00342.json
+[2026-02-18 12:57:08] Processed 343000 chunks
+[2026-02-18 12:57:08] Processing ConflictingChunkReport_00343.json
+[2026-02-18 12:57:12] Processed 344000 chunks
+[2026-02-18 12:57:12] Processing ConflictingChunkReport_00344.json
+[2026-02-18 12:57:12] Wrote 1000 → train_part_95.json
+[2026-02-18 12:57:15] Processed 345000 chunks
+[2026-02-18 12:57:15] Processing ConflictingChunkReport_00345.json
+[2026-02-18 12:57:18] Processed 346000 chunks
+[2026-02-18 12:57:18] Processing ConflictingChunkReport_00346.json
+[2026-02-18 12:57:22] Processed 347000 chunks
+[2026-02-18 12:57:22] Processing ConflictingChunkReport_00347.json
+[2026-02-18 12:57:24] Wrote 1000 → train_part_96.json
+[2026-02-18 12:57:26] Processed 348000 chunks
+[2026-02-18 12:57:26] Processing ConflictingChunkReport_00348.json
+[2026-02-18 12:57:31] Processed 349000 chunks
+[2026-02-18 12:57:31] Processing ConflictingChunkReport_00349.json
+[2026-02-18 12:57:34] Processed 350000 chunks
+[2026-02-18 12:57:35] Processing ConflictingChunkReport_00350.json
+[2026-02-18 12:57:36] Wrote 1000 → train_part_97.json
+[2026-02-18 12:57:38] Processed 351000 chunks
+[2026-02-18 12:57:38] Processing ConflictingChunkReport_00351.json
+[2026-02-18 12:57:41] Wrote 1000 → test_part_22.json
+[2026-02-18 12:57:42] Processed 352000 chunks
+[2026-02-18 12:57:42] Processing ConflictingChunkReport_00352.json
+[2026-02-18 12:57:45] Processed 353000 chunks
+[2026-02-18 12:57:45] Processing ConflictingChunkReport_00353.json
+[2026-02-18 12:57:48] Wrote 1000 → train_part_98.json
+[2026-02-18 12:57:49] Processed 354000 chunks
+[2026-02-18 12:57:49] Processing ConflictingChunkReport_00354.json
+[2026-02-18 12:57:52] Processed 355000 chunks
+[2026-02-18 12:57:52] Processing ConflictingChunkReport_00355.json
+[2026-02-18 12:57:56] Processed 356000 chunks
+[2026-02-18 12:57:56] Processing ConflictingChunkReport_00356.json
+[2026-02-18 12:57:59] Wrote 1000 → train_part_99.json
+[2026-02-18 12:57:59] Processed 357000 chunks
+[2026-02-18 12:57:59] Processing ConflictingChunkReport_00357.json
+[2026-02-18 12:58:03] Processed 358000 chunks
+[2026-02-18 12:58:03] Processing ConflictingChunkReport_00358.json
+[2026-02-18 12:58:05] Processed 359000 chunks
+[2026-02-18 12:58:05] Processing ConflictingChunkReport_00359.json
+[2026-02-18 12:58:08] Processed 360000 chunks
+[2026-02-18 12:58:08] Processing ConflictingChunkReport_00360.json
+[2026-02-18 12:58:09] Wrote 1000 → train_part_100.json
+[2026-02-18 12:58:12] Processed 361000 chunks
+[2026-02-18 12:58:12] Processing ConflictingChunkReport_00361.json
+[2026-02-18 12:58:14] Wrote 1000 → test_part_23.json
+[2026-02-18 12:58:14] Processed 362000 chunks
+[2026-02-18 12:58:14] Processing ConflictingChunkReport_00362.json
+[2026-02-18 12:58:17] Processed 363000 chunks
+[2026-02-18 12:58:17] Processing ConflictingChunkReport_00363.json
+[2026-02-18 12:58:19] Wrote 1000 → train_part_101.json
+[2026-02-18 12:58:20] Processed 364000 chunks
+[2026-02-18 12:58:20] Processing ConflictingChunkReport_00364.json
+[2026-02-18 12:58:23] Processed 365000 chunks
+[2026-02-18 12:58:23] Processing ConflictingChunkReport_00365.json
+[2026-02-18 12:58:26] Processed 366000 chunks
+[2026-02-18 12:58:26] Processing ConflictingChunkReport_00366.json
+[2026-02-18 12:58:29] Processed 367000 chunks
+[2026-02-18 12:58:29] Processing ConflictingChunkReport_00367.json
+[2026-02-18 12:58:30] Wrote 1000 → train_part_102.json
+[2026-02-18 12:58:33] Processed 368000 chunks
+[2026-02-18 12:58:33] Processing ConflictingChunkReport_00368.json
+[2026-02-18 12:58:36] Processed 369000 chunks
+[2026-02-18 12:58:36] Processing ConflictingChunkReport_00369.json
+[2026-02-18 12:58:39] Processed 370000 chunks
+[2026-02-18 12:58:39] Processing ConflictingChunkReport_00370.json
+[2026-02-18 12:58:40] Wrote 1000 → train_part_103.json
+[2026-02-18 12:58:42] Processed 371000 chunks
+[2026-02-18 12:58:42] Processing ConflictingChunkReport_00371.json
+[2026-02-18 12:58:45] Processed 372000 chunks
+[2026-02-18 12:58:45] Processing ConflictingChunkReport_00372.json
+[2026-02-18 12:58:48] Processed 373000 chunks
+[2026-02-18 12:58:48] Processing ConflictingChunkReport_00373.json
+[2026-02-18 12:58:51] Processed 374000 chunks
+[2026-02-18 12:58:51] Processing ConflictingChunkReport_00374.json
+[2026-02-18 12:58:51] Wrote 1000 → train_part_104.json
+[2026-02-18 12:58:54] Processed 375000 chunks
+[2026-02-18 12:58:54] Processing ConflictingChunkReport_00375.json
+[2026-02-18 12:58:58] Processed 376000 chunks
+[2026-02-18 12:58:58] Processing ConflictingChunkReport_00376.json
+[2026-02-18 12:59:00] Processed 377000 chunks
+[2026-02-18 12:59:00] Processing ConflictingChunkReport_00377.json
+[2026-02-18 12:59:02] Wrote 1000 → train_part_105.json
+[2026-02-18 12:59:03] Processed 378000 chunks
+[2026-02-18 12:59:03] Processing ConflictingChunkReport_00378.json
+[2026-02-18 12:59:05] Wrote 1000 → test_part_24.json
+[2026-02-18 12:59:06] Processed 379000 chunks
+[2026-02-18 12:59:06] Processing ConflictingChunkReport_00379.json
+[2026-02-18 12:59:10] Processed 380000 chunks
+[2026-02-18 12:59:10] Processing ConflictingChunkReport_00380.json
+[2026-02-18 12:59:13] Processed 381000 chunks
+[2026-02-18 12:59:13] Processing ConflictingChunkReport_00381.json
+[2026-02-18 12:59:13] Wrote 1000 → train_part_106.json
+[2026-02-18 12:59:16] Processed 382000 chunks
+[2026-02-18 12:59:16] Processing ConflictingChunkReport_00382.json
+[2026-02-18 12:59:19] Processed 383000 chunks
+[2026-02-18 12:59:19] Processing ConflictingChunkReport_00383.json
+[2026-02-18 12:59:23] Processed 384000 chunks
+[2026-02-18 12:59:23] Processing ConflictingChunkReport_00384.json
+[2026-02-18 12:59:24] Wrote 1000 → train_part_107.json
+[2026-02-18 12:59:26] Processed 385000 chunks
+[2026-02-18 12:59:26] Processing ConflictingChunkReport_00385.json
+[2026-02-18 12:59:29] Processed 386000 chunks
+[2026-02-18 12:59:29] Processing ConflictingChunkReport_00386.json
+[2026-02-18 12:59:33] Processed 387000 chunks
+[2026-02-18 12:59:33] Processing ConflictingChunkReport_00387.json
+[2026-02-18 12:59:36] Wrote 1000 → train_part_108.json
+[2026-02-18 12:59:36] Processed 388000 chunks
+[2026-02-18 12:59:36] Processing ConflictingChunkReport_00388.json
+[2026-02-18 12:59:39] Processed 389000 chunks
+[2026-02-18 12:59:39] Processing ConflictingChunkReport_00389.json
+[2026-02-18 12:59:43] Processed 390000 chunks
+[2026-02-18 12:59:43] Processing ConflictingChunkReport_00390.json
+[2026-02-18 12:59:45] Processed 391000 chunks
+[2026-02-18 12:59:45] Processing ConflictingChunkReport_00391.json
+[2026-02-18 12:59:48] Wrote 1000 → train_part_109.json
+[2026-02-18 12:59:49] Processed 392000 chunks
+[2026-02-18 12:59:49] Processing ConflictingChunkReport_00392.json
+[2026-02-18 12:59:52] Processed 393000 chunks
+[2026-02-18 12:59:52] Processing ConflictingChunkReport_00393.json
+[2026-02-18 12:59:53] Wrote 1000 → test_part_25.json
+[2026-02-18 12:59:56] Processed 394000 chunks
+[2026-02-18 12:59:56] Processing ConflictingChunkReport_00394.json
+[2026-02-18 12:59:59] Wrote 1000 → train_part_110.json
+[2026-02-18 12:59:59] Processed 395000 chunks
+[2026-02-18 12:59:59] Processing ConflictingChunkReport_00395.json
+[2026-02-18 13:00:03] Processed 396000 chunks
+[2026-02-18 13:00:03] Processing ConflictingChunkReport_00396.json
+[2026-02-18 13:00:07] Processed 397000 chunks
+[2026-02-18 13:00:07] Processing ConflictingChunkReport_00397.json
+[2026-02-18 13:00:10] Processed 398000 chunks
+[2026-02-18 13:00:10] Processing ConflictingChunkReport_00398.json
+[2026-02-18 13:00:11] Wrote 1000 → train_part_111.json
+[2026-02-18 13:00:13] Processed 399000 chunks
+[2026-02-18 13:00:13] Processing ConflictingChunkReport_00399.json
+[2026-02-18 13:00:16] Processed 400000 chunks
+[2026-02-18 13:00:16] Processing ConflictingChunkReport_00400.json
+[2026-02-18 13:00:19] Processed 401000 chunks
+[2026-02-18 13:00:19] Processing ConflictingChunkReport_00401.json
+[2026-02-18 13:00:22] Processed 402000 chunks
+[2026-02-18 13:00:22] Processing ConflictingChunkReport_00402.json
+[2026-02-18 13:00:22] Wrote 1000 → train_part_112.json
+[2026-02-18 13:00:25] Processed 403000 chunks
+[2026-02-18 13:00:25] Processing ConflictingChunkReport_00403.json
+[2026-02-18 13:00:28] Processed 404000 chunks
+[2026-02-18 13:00:28] Processing ConflictingChunkReport_00404.json
+[2026-02-18 13:00:31] Processed 405000 chunks
+[2026-02-18 13:00:31] Processing ConflictingChunkReport_00405.json
+[2026-02-18 13:00:34] Processed 406000 chunks
+[2026-02-18 13:00:34] Processing ConflictingChunkReport_00406.json
+[2026-02-18 13:00:35] Wrote 1000 → train_part_113.json
+[2026-02-18 13:00:38] Processed 407000 chunks
+[2026-02-18 13:00:38] Processing ConflictingChunkReport_00407.json
+[2026-02-18 13:00:41] Processed 408000 chunks
+[2026-02-18 13:00:41] Processing ConflictingChunkReport_00408.json
+[2026-02-18 13:00:42] Wrote 1000 → test_part_26.json
+[2026-02-18 13:00:44] Processed 409000 chunks
+[2026-02-18 13:00:44] Processing ConflictingChunkReport_00409.json
+[2026-02-18 13:00:47] Processed 410000 chunks
+[2026-02-18 13:00:47] Processing ConflictingChunkReport_00410.json
+[2026-02-18 13:00:48] Wrote 1000 → train_part_114.json
+[2026-02-18 13:00:51] Processed 411000 chunks
+[2026-02-18 13:00:51] Processing ConflictingChunkReport_00411.json
+[2026-02-18 13:00:54] Processed 412000 chunks
+[2026-02-18 13:00:54] Processing ConflictingChunkReport_00412.json
+[2026-02-18 13:00:57] Processed 413000 chunks
+[2026-02-18 13:00:57] Processing ConflictingChunkReport_00413.json
+[2026-02-18 13:00:58] Wrote 1000 → train_part_115.json
+[2026-02-18 13:01:00] Processed 414000 chunks
+[2026-02-18 13:01:00] Processing ConflictingChunkReport_00414.json
+[2026-02-18 13:01:04] Processed 415000 chunks
+[2026-02-18 13:01:04] Processing ConflictingChunkReport_00415.json
+[2026-02-18 13:01:08] Processed 416000 chunks
+[2026-02-18 13:01:08] Processing ConflictingChunkReport_00416.json
+[2026-02-18 13:01:12] Processed 417000 chunks
+[2026-02-18 13:01:12] Processing ConflictingChunkReport_00417.json
+[2026-02-18 13:01:12] Wrote 1000 → train_part_116.json
+[2026-02-18 13:01:16] Processed 418000 chunks
+[2026-02-18 13:01:16] Processing ConflictingChunkReport_00418.json
+[2026-02-18 13:01:19] Processed 419000 chunks
+[2026-02-18 13:01:19] Processing ConflictingChunkReport_00419.json
+[2026-02-18 13:01:23] Processed 420000 chunks
+[2026-02-18 13:01:23] Processing ConflictingChunkReport_00420.json
+[2026-02-18 13:01:26] Processed 421000 chunks
+[2026-02-18 13:01:26] Processing ConflictingChunkReport_00421.json
+[2026-02-18 13:01:27] Wrote 1000 → train_part_117.json
+[2026-02-18 13:01:28] Processed 422000 chunks
+[2026-02-18 13:01:28] Processing ConflictingChunkReport_00422.json
+[2026-02-18 13:01:32] Processed 423000 chunks
+[2026-02-18 13:01:32] Processing ConflictingChunkReport_00423.json
+[2026-02-18 13:01:35] Processed 424000 chunks
+[2026-02-18 13:01:35] Processing ConflictingChunkReport_00424.json
+[2026-02-18 13:01:39] Processed 425000 chunks
+[2026-02-18 13:01:39] Processing ConflictingChunkReport_00425.json
+[2026-02-18 13:01:40] Wrote 1000 → test_part_27.json
+[2026-02-18 13:01:40] Wrote 1000 → train_part_118.json
+[2026-02-18 13:01:43] Processed 426000 chunks
+[2026-02-18 13:01:43] Processing ConflictingChunkReport_00426.json
+[2026-02-18 13:01:47] Processed 427000 chunks
+[2026-02-18 13:01:47] Processing ConflictingChunkReport_00427.json
+[2026-02-18 13:01:50] Processed 428000 chunks
+[2026-02-18 13:01:50] Processing ConflictingChunkReport_00428.json
+[2026-02-18 13:01:53] Processed 429000 chunks
+[2026-02-18 13:01:53] Processing ConflictingChunkReport_00429.json
+[2026-02-18 13:01:55] Wrote 1000 → train_part_119.json
+[2026-02-18 13:01:56] Processed 430000 chunks
+[2026-02-18 13:01:56] Processing ConflictingChunkReport_00430.json
+[2026-02-18 13:02:00] Processed 431000 chunks
+[2026-02-18 13:02:00] Processing ConflictingChunkReport_00431.json
+[2026-02-18 13:02:03] Processed 432000 chunks
+[2026-02-18 13:02:03] Processing ConflictingChunkReport_00432.json
+[2026-02-18 13:02:07] Processed 433000 chunks
+[2026-02-18 13:02:07] Processing ConflictingChunkReport_00433.json
+[2026-02-18 13:02:07] Wrote 1000 → train_part_120.json
+[2026-02-18 13:02:10] Processed 434000 chunks
+[2026-02-18 13:02:10] Processing ConflictingChunkReport_00434.json
+[2026-02-18 13:02:13] Processed 435000 chunks
+[2026-02-18 13:02:13] Processing ConflictingChunkReport_00435.json
+[2026-02-18 13:02:16] Processed 436000 chunks
+[2026-02-18 13:02:16] Processing ConflictingChunkReport_00436.json
+[2026-02-18 13:02:18] Wrote 1000 → train_part_121.json
+[2026-02-18 13:02:19] Processed 437000 chunks
+[2026-02-18 13:02:19] Processing ConflictingChunkReport_00437.json
+[2026-02-18 13:02:22] Processed 438000 chunks
+[2026-02-18 13:02:22] Processing ConflictingChunkReport_00438.json
+[2026-02-18 13:02:25] Processed 439000 chunks
+[2026-02-18 13:02:25] Processing ConflictingChunkReport_00439.json
+[2026-02-18 13:02:27] Wrote 1000 → test_part_28.json
+[2026-02-18 13:02:28] Processed 440000 chunks
+[2026-02-18 13:02:28] Processing ConflictingChunkReport_00440.json
+[2026-02-18 13:02:29] Wrote 1000 → train_part_122.json
+[2026-02-18 13:02:31] Processed 441000 chunks
+[2026-02-18 13:02:31] Processing ConflictingChunkReport_00441.json
+[2026-02-18 13:02:34] Processed 442000 chunks
+[2026-02-18 13:02:34] Processing ConflictingChunkReport_00442.json
+[2026-02-18 13:02:36] Processed 443000 chunks
+[2026-02-18 13:02:36] Processing ConflictingChunkReport_00443.json
+[2026-02-18 13:02:39] Processed 444000 chunks
+[2026-02-18 13:02:39] Processing ConflictingChunkReport_00444.json
+[2026-02-18 13:02:40] Wrote 1000 → train_part_123.json
+[2026-02-18 13:02:42] Processed 445000 chunks
+[2026-02-18 13:02:42] Processing ConflictingChunkReport_00445.json
+[2026-02-18 13:02:45] Processed 446000 chunks
+[2026-02-18 13:02:45] Processing ConflictingChunkReport_00446.json
+[2026-02-18 13:02:48] Processed 447000 chunks
+[2026-02-18 13:02:48] Processing ConflictingChunkReport_00447.json
+[2026-02-18 13:02:50] Wrote 1000 → train_part_124.json
+[2026-02-18 13:02:51] Processed 448000 chunks
+[2026-02-18 13:02:51] Processing ConflictingChunkReport_00448.json
+[2026-02-18 13:02:53] Processed 449000 chunks
+[2026-02-18 13:02:53] Processing ConflictingChunkReport_00449.json
+[2026-02-18 13:02:56] Processed 450000 chunks
+[2026-02-18 13:02:56] Processing ConflictingChunkReport_00450.json
+[2026-02-18 13:02:59] Processed 451000 chunks
+[2026-02-18 13:02:59] Processing ConflictingChunkReport_00451.json
+[2026-02-18 13:03:01] Wrote 1000 → train_part_125.json
+[2026-02-18 13:03:01] Processed 452000 chunks
+[2026-02-18 13:03:01] Processing ConflictingChunkReport_00452.json
+[2026-02-18 13:03:05] Processed 453000 chunks
+[2026-02-18 13:03:05] Processing ConflictingChunkReport_00453.json
+[2026-02-18 13:03:08] Processed 454000 chunks
+[2026-02-18 13:03:08] Processing ConflictingChunkReport_00454.json
+[2026-02-18 13:03:11] Processed 455000 chunks
+[2026-02-18 13:03:11] Processing ConflictingChunkReport_00455.json
+[2026-02-18 13:03:11] Wrote 1000 → train_part_126.json
+[2026-02-18 13:03:14] Processed 456000 chunks
+[2026-02-18 13:03:14] Processing ConflictingChunkReport_00456.json
+[2026-02-18 13:03:16] Processed 457000 chunks
+[2026-02-18 13:03:16] Processing ConflictingChunkReport_00457.json
+[2026-02-18 13:03:19] Processed 458000 chunks
+[2026-02-18 13:03:19] Processing ConflictingChunkReport_00458.json
+[2026-02-18 13:03:20] Wrote 1000 → train_part_127.json
+[2026-02-18 13:03:22] Processed 459000 chunks
+[2026-02-18 13:03:22] Processing ConflictingChunkReport_00459.json
+[2026-02-18 13:03:25] Processed 460000 chunks
+[2026-02-18 13:03:25] Processing ConflictingChunkReport_00460.json
+[2026-02-18 13:03:28] Wrote 1000 → test_part_29.json
+[2026-02-18 13:03:28] Processed 461000 chunks
+[2026-02-18 13:03:28] Processing ConflictingChunkReport_00461.json
+[2026-02-18 13:03:31] Wrote 1000 → train_part_128.json
+[2026-02-18 13:03:32] Processed 462000 chunks
+[2026-02-18 13:03:32] Processing ConflictingChunkReport_00462.json
+[2026-02-18 13:03:35] Processed 463000 chunks
+[2026-02-18 13:03:35] Processing ConflictingChunkReport_00463.json
+[2026-02-18 13:03:38] Processed 464000 chunks
+[2026-02-18 13:03:38] Processing ConflictingChunkReport_00464.json
+[2026-02-18 13:03:40] Wrote 1000 → train_part_129.json
+[2026-02-18 13:03:42] Processed 465000 chunks
+[2026-02-18 13:03:42] Processing ConflictingChunkReport_00465.json
+[2026-02-18 13:03:45] Processed 466000 chunks
+[2026-02-18 13:03:45] Processing ConflictingChunkReport_00466.json
+[2026-02-18 13:03:47] Processed 467000 chunks
+[2026-02-18 13:03:47] Processing ConflictingChunkReport_00467.json
+[2026-02-18 13:03:49] Wrote 1000 → train_part_130.json
+[2026-02-18 13:03:49] Processed 468000 chunks
+[2026-02-18 13:03:49] Processing ConflictingChunkReport_00468.json
+[2026-02-18 13:03:52] Processed 469000 chunks
+[2026-02-18 13:03:52] Processing ConflictingChunkReport_00469.json
+[2026-02-18 13:03:55] Processed 470000 chunks
+[2026-02-18 13:03:55] Processing ConflictingChunkReport_00470.json
+[2026-02-18 13:03:58] Processed 471000 chunks
+[2026-02-18 13:03:58] Processing ConflictingChunkReport_00471.json
+[2026-02-18 13:03:59] Wrote 1000 → train_part_131.json
+[2026-02-18 13:04:00] Processed 472000 chunks
+[2026-02-18 13:04:00] Processing ConflictingChunkReport_00472.json
+[2026-02-18 13:04:03] Processed 473000 chunks
+[2026-02-18 13:04:03] Processing ConflictingChunkReport_00473.json
+[2026-02-18 13:04:06] Processed 474000 chunks
+[2026-02-18 13:04:06] Processing ConflictingChunkReport_00474.json
+[2026-02-18 13:04:07] Wrote 1000 → train_part_132.json
+[2026-02-18 13:04:08] Processed 475000 chunks
+[2026-02-18 13:04:08] Processing ConflictingChunkReport_00475.json
+[2026-02-18 13:04:12] Processed 476000 chunks
+[2026-02-18 13:04:12] Processing ConflictingChunkReport_00476.json
+[2026-02-18 13:04:15] Processed 477000 chunks
+[2026-02-18 13:04:15] Processing ConflictingChunkReport_00477.json
+[2026-02-18 13:04:17] Wrote 1000 → train_part_133.json
+[2026-02-18 13:04:18] Processed 478000 chunks
+[2026-02-18 13:04:18] Processing ConflictingChunkReport_00478.json
+[2026-02-18 13:04:18] Wrote 1000 → test_part_30.json
+[2026-02-18 13:04:21] Processed 479000 chunks
+[2026-02-18 13:04:21] Processing ConflictingChunkReport_00479.json
+[2026-02-18 13:04:25] Processed 480000 chunks
+[2026-02-18 13:04:25] Processing ConflictingChunkReport_00480.json
+[2026-02-18 13:04:28] Processed 481000 chunks
+[2026-02-18 13:04:28] Processing ConflictingChunkReport_00481.json
+[2026-02-18 13:04:30] Wrote 1000 → train_part_134.json
+[2026-02-18 13:04:32] Processed 482000 chunks
+[2026-02-18 13:04:32] Processing ConflictingChunkReport_00482.json
+[2026-02-18 13:04:35] Processed 483000 chunks
+[2026-02-18 13:04:35] Processing ConflictingChunkReport_00483.json
+[2026-02-18 13:04:39] Processed 484000 chunks
+[2026-02-18 13:04:39] Processing ConflictingChunkReport_00484.json
+[2026-02-18 13:04:41] Wrote 1000 → train_part_135.json
+[2026-02-18 13:04:43] Processed 485000 chunks
+[2026-02-18 13:04:43] Processing ConflictingChunkReport_00485.json
+[2026-02-18 13:04:45] Processed 486000 chunks
+[2026-02-18 13:04:45] Processing ConflictingChunkReport_00486.json
+[2026-02-18 13:04:49] Processed 487000 chunks
+[2026-02-18 13:04:49] Processing ConflictingChunkReport_00487.json
+[2026-02-18 13:04:51] Wrote 1000 → train_part_136.json
+[2026-02-18 13:04:52] Processed 488000 chunks
+[2026-02-18 13:04:52] Processing ConflictingChunkReport_00488.json
+[2026-02-18 13:04:55] Processed 489000 chunks
+[2026-02-18 13:04:55] Processing ConflictingChunkReport_00489.json
+[2026-02-18 13:04:57] Processed 490000 chunks
+[2026-02-18 13:04:57] Processing ConflictingChunkReport_00490.json
+[2026-02-18 13:05:00] Wrote 1000 → train_part_137.json
+[2026-02-18 13:05:01] Processed 491000 chunks
+[2026-02-18 13:05:01] Processing ConflictingChunkReport_00491.json
+[2026-02-18 13:05:03] Processed 492000 chunks
+[2026-02-18 13:05:03] Processing ConflictingChunkReport_00492.json
+[2026-02-18 13:05:06] Wrote 1000 → test_part_31.json
+[2026-02-18 13:05:07] Processed 493000 chunks
+[2026-02-18 13:05:07] Processing ConflictingChunkReport_00493.json
+[2026-02-18 13:05:09] Wrote 1000 → train_part_138.json
+[2026-02-18 13:05:10] Processed 494000 chunks
+[2026-02-18 13:05:10] Processing ConflictingChunkReport_00494.json
+[2026-02-18 13:05:13] Processed 495000 chunks
+[2026-02-18 13:05:13] Processing ConflictingChunkReport_00495.json
+[2026-02-18 13:05:17] Processed 496000 chunks
+[2026-02-18 13:05:17] Processing ConflictingChunkReport_00496.json
+[2026-02-18 13:05:20] Wrote 1000 → train_part_139.json
+[2026-02-18 13:05:20] Processed 497000 chunks
+[2026-02-18 13:05:20] Processing ConflictingChunkReport_00497.json
+[2026-02-18 13:05:23] Processed 498000 chunks
+[2026-02-18 13:05:23] Processing ConflictingChunkReport_00498.json
+[2026-02-18 13:05:26] Processed 499000 chunks
+[2026-02-18 13:05:26] Processing ConflictingChunkReport_00499.json
+[2026-02-18 13:05:30] Processed 500000 chunks
+[2026-02-18 13:05:30] Processing ConflictingChunkReport_00500.json
+[2026-02-18 13:05:31] Wrote 1000 → train_part_140.json
+[2026-02-18 13:05:33] Processed 501000 chunks
+[2026-02-18 13:05:33] Processing ConflictingChunkReport_00501.json
+[2026-02-18 13:05:37] Processed 502000 chunks
+[2026-02-18 13:05:37] Processing ConflictingChunkReport_00502.json
+[2026-02-18 13:05:40] Processed 503000 chunks
+[2026-02-18 13:05:40] Processing ConflictingChunkReport_00503.json
+[2026-02-18 13:05:41] Wrote 1000 → train_part_141.json
+[2026-02-18 13:05:43] Processed 504000 chunks
+[2026-02-18 13:05:43] Processing ConflictingChunkReport_00504.json
+[2026-02-18 13:05:46] Processed 505000 chunks
+[2026-02-18 13:05:46] Processing ConflictingChunkReport_00505.json
+[2026-02-18 13:05:50] Wrote 1000 → train_part_142.json
+[2026-02-18 13:05:50] Processed 506000 chunks
+[2026-02-18 13:05:50] Processing ConflictingChunkReport_00506.json
+[2026-02-18 13:05:53] Wrote 1000 → test_part_32.json
+[2026-02-18 13:05:53] Processed 507000 chunks
+[2026-02-18 13:05:53] Processing ConflictingChunkReport_00507.json
+[2026-02-18 13:05:56] Processed 508000 chunks
+[2026-02-18 13:05:56] Processing ConflictingChunkReport_00508.json
+[2026-02-18 13:05:59] Wrote 1000 → train_part_143.json
+[2026-02-18 13:05:59] Processed 509000 chunks
+[2026-02-18 13:05:59] Processing ConflictingChunkReport_00509.json
+[2026-02-18 13:06:02] Processed 510000 chunks
+[2026-02-18 13:06:02] Processing ConflictingChunkReport_00510.json
+[2026-02-18 13:06:05] Processed 511000 chunks
+[2026-02-18 13:06:05] Processing ConflictingChunkReport_00511.json
+[2026-02-18 13:06:07] Wrote 1000 → train_part_144.json
+[2026-02-18 13:06:08] Processed 512000 chunks
+[2026-02-18 13:06:08] Processing ConflictingChunkReport_00512.json
+[2026-02-18 13:06:12] Processed 513000 chunks
+[2026-02-18 13:06:12] Processing ConflictingChunkReport_00513.json
+[2026-02-18 13:06:14] Processed 514000 chunks
+[2026-02-18 13:06:14] Processing ConflictingChunkReport_00514.json
+[2026-02-18 13:06:16] Wrote 1000 → train_part_145.json
+[2026-02-18 13:06:17] Processed 515000 chunks
+[2026-02-18 13:06:17] Processing ConflictingChunkReport_00515.json
+[2026-02-18 13:06:19] Processed 516000 chunks
+[2026-02-18 13:06:19] Processing ConflictingChunkReport_00516.json
+[2026-02-18 13:06:22] Processed 517000 chunks
+[2026-02-18 13:06:22] Processing ConflictingChunkReport_00517.json
+[2026-02-18 13:06:24] Processed 518000 chunks
+[2026-02-18 13:06:24] Processing ConflictingChunkReport_00518.json
+[2026-02-18 13:06:26] Wrote 1000 → train_part_146.json
+[2026-02-18 13:06:26] Processed 519000 chunks
+[2026-02-18 13:06:26] Processing ConflictingChunkReport_00519.json
+[2026-02-18 13:06:29] Processed 520000 chunks
+[2026-02-18 13:06:29] Processing ConflictingChunkReport_00520.json
+[2026-02-18 13:06:31] Processed 521000 chunks
+[2026-02-18 13:06:31] Processing ConflictingChunkReport_00521.json
+[2026-02-18 13:06:33] Processed 522000 chunks
+[2026-02-18 13:06:33] Processing ConflictingChunkReport_00522.json
+[2026-02-18 13:06:35] Processed 523000 chunks
+[2026-02-18 13:06:35] Processing ConflictingChunkReport_00523.json
+[2026-02-18 13:06:36] Wrote 1000 → train_part_147.json
+[2026-02-18 13:06:36] Processed 524000 chunks
+[2026-02-18 13:06:36] Processing ConflictingChunkReport_00524.json
+[2026-02-18 13:06:38] Processed 525000 chunks
+[2026-02-18 13:06:38] Processing ConflictingChunkReport_00525.json
+[2026-02-18 13:06:42] Processed 526000 chunks
+[2026-02-18 13:06:42] Processing ConflictingChunkReport_00526.json
+[2026-02-18 13:06:42] Wrote 1000 → test_part_33.json
+[2026-02-18 13:06:46] Processed 527000 chunks
+[2026-02-18 13:06:46] Processing ConflictingChunkReport_00527.json
+[2026-02-18 13:06:48] Wrote 1000 → train_part_148.json
+[2026-02-18 13:06:50] Processed 528000 chunks
+[2026-02-18 13:06:50] Processing ConflictingChunkReport_00528.json
+[2026-02-18 13:06:53] Processed 529000 chunks
+[2026-02-18 13:06:53] Processing ConflictingChunkReport_00529.json
+[2026-02-18 13:06:56] Wrote 1000 → train_part_149.json
+[2026-02-18 13:06:56] Processed 530000 chunks
+[2026-02-18 13:06:56] Processing ConflictingChunkReport_00530.json
+[2026-02-18 13:06:58] Processed 531000 chunks
+[2026-02-18 13:06:58] Processing ConflictingChunkReport_00531.json
+[2026-02-18 13:07:00] Processed 532000 chunks
+[2026-02-18 13:07:00] Processing ConflictingChunkReport_00532.json
+[2026-02-18 13:07:01] Processed 533000 chunks
+[2026-02-18 13:07:01] Processing ConflictingChunkReport_00533.json
+[2026-02-18 13:07:02] Processed 534000 chunks
+[2026-02-18 13:07:02] Processing ConflictingChunkReport_00534.json
+[2026-02-18 13:07:02] Processed 535000 chunks
+[2026-02-18 13:07:02] Processing ConflictingChunkReport_00535.json
+[2026-02-18 13:07:02] Processed 536000 chunks
+[2026-02-18 13:07:02] Processing ConflictingChunkReport_00536.json
+[2026-02-18 13:07:03] Processed 537000 chunks
+[2026-02-18 13:07:03] Processing ConflictingChunkReport_00537.json
+[2026-02-18 13:07:03] Wrote 1000 → train_part_150.json
+[2026-02-18 13:07:04] Processed 538000 chunks
+[2026-02-18 13:07:04] Processing ConflictingChunkReport_00538.json
+[2026-02-18 13:07:05] Processed 539000 chunks
+[2026-02-18 13:07:05] Processing ConflictingChunkReport_00539.json
+[2026-02-18 13:07:06] Processed 540000 chunks
+[2026-02-18 13:07:06] Processing ConflictingChunkReport_00540.json
+[2026-02-18 13:07:08] Processed 541000 chunks
+[2026-02-18 13:07:08] Processing ConflictingChunkReport_00541.json
+[2026-02-18 13:07:09] Processed 542000 chunks
+[2026-02-18 13:07:09] Processing ConflictingChunkReport_00542.json
+[2026-02-18 13:07:10] Processed 543000 chunks
+[2026-02-18 13:07:10] Processing ConflictingChunkReport_00543.json
+[2026-02-18 13:07:11] Wrote 1000 → train_part_151.json
+[2026-02-18 13:07:12] Processed 544000 chunks
+[2026-02-18 13:07:12] Processing ConflictingChunkReport_00544.json
+[2026-02-18 13:07:15] Processed 545000 chunks
+[2026-02-18 13:07:16] Processing ConflictingChunkReport_00545.json
+[2026-02-18 13:07:18] Processed 546000 chunks
+[2026-02-18 13:07:18] Processing ConflictingChunkReport_00546.json
+[2026-02-18 13:07:19] Wrote 1000 → train_part_152.json
+[2026-02-18 13:07:21] Processed 547000 chunks
+[2026-02-18 13:07:21] Processing ConflictingChunkReport_00547.json
+[2026-02-18 13:07:23] Processed 548000 chunks
+[2026-02-18 13:07:23] Processing ConflictingChunkReport_00548.json
+[2026-02-18 13:07:26] Wrote 1000 → train_part_153.json
+[2026-02-18 13:07:26] Processed 549000 chunks
+[2026-02-18 13:07:26] Processing ConflictingChunkReport_00549.json
+[2026-02-18 13:07:31] Processed 550000 chunks
+[2026-02-18 13:07:31] Processing ConflictingChunkReport_00550.json
+[2026-02-18 13:07:35] Processed 551000 chunks
+[2026-02-18 13:07:35] Processing ConflictingChunkReport_00551.json
+[2026-02-18 13:07:37] Wrote 1000 → train_part_154.json
+[2026-02-18 13:07:37] Processed 552000 chunks
+[2026-02-18 13:07:37] Processing ConflictingChunkReport_00552.json
+[2026-02-18 13:07:39] Processed 553000 chunks
+[2026-02-18 13:07:39] Processing ConflictingChunkReport_00553.json
+[2026-02-18 13:07:41] Processed 554000 chunks
+[2026-02-18 13:07:41] Processing ConflictingChunkReport_00554.json
+[2026-02-18 13:07:44] Processed 555000 chunks
+[2026-02-18 13:07:44] Processing ConflictingChunkReport_00555.json
+[2026-02-18 13:07:45] Wrote 1000 → train_part_155.json
+[2026-02-18 13:07:47] Processed 556000 chunks
+[2026-02-18 13:07:47] Processing ConflictingChunkReport_00556.json
+[2026-02-18 13:07:48] Processed 557000 chunks
+[2026-02-18 13:07:48] Processing ConflictingChunkReport_00557.json
+[2026-02-18 13:07:51] Processed 558000 chunks
+[2026-02-18 13:07:51] Processing ConflictingChunkReport_00558.json
+[2026-02-18 13:07:53] Processed 559000 chunks
+[2026-02-18 13:07:53] Processing ConflictingChunkReport_00559.json
+[2026-02-18 13:07:53] Wrote 1000 → train_part_156.json
+[2026-02-18 13:07:54] Processed 560000 chunks
+[2026-02-18 13:07:54] Processing ConflictingChunkReport_00560.json
+[2026-02-18 13:07:55] Processed 561000 chunks
+[2026-02-18 13:07:55] Processing ConflictingChunkReport_00561.json
+[2026-02-18 13:07:56] Processed 562000 chunks
+[2026-02-18 13:07:56] Processing ConflictingChunkReport_00562.json
+[2026-02-18 13:08:02] Processed 563000 chunks
+[2026-02-18 13:08:02] Processing ConflictingChunkReport_00563.json
+[2026-02-18 13:08:09] Processed 564000 chunks
+[2026-02-18 13:08:09] Processing ConflictingChunkReport_00564.json
+[2026-02-18 13:08:09] Processed 565000 chunks
+[2026-02-18 13:08:09] Processing ConflictingChunkReport_00565.json
+[2026-02-18 13:08:10] Processed 566000 chunks
+[2026-02-18 13:08:10] Processing ConflictingChunkReport_00566.json
+[2026-02-18 13:08:12] Wrote 1000 → test_part_34.json
+[2026-02-18 13:08:14] Processed 567000 chunks
+[2026-02-18 13:08:14] Processing ConflictingChunkReport_00567.json
+[2026-02-18 13:08:18] Processed 568000 chunks
+[2026-02-18 13:08:18] Processing ConflictingChunkReport_00568.json
+[2026-02-18 13:08:18] Processed 569000 chunks
+[2026-02-18 13:08:18] Processing ConflictingChunkReport_00569.json
+[2026-02-18 13:08:19] Processed 570000 chunks
+[2026-02-18 13:08:19] Processing ConflictingChunkReport_00570.json
+[2026-02-18 13:08:19] Processed 571000 chunks
+[2026-02-18 13:08:19] Processing ConflictingChunkReport_00571.json
+[2026-02-18 13:08:19] Processed 572000 chunks
+[2026-02-18 13:08:19] Processing ConflictingChunkReport_00572.json
+[2026-02-18 13:08:19] Processed 573000 chunks
+[2026-02-18 13:08:19] Processing ConflictingChunkReport_00573.json
+[2026-02-18 13:08:20] Processed 574000 chunks
+[2026-02-18 13:08:20] Processing ConflictingChunkReport_00574.json
+[2026-02-18 13:08:20] Processed 575000 chunks
+[2026-02-18 13:08:20] Processing ConflictingChunkReport_00575.json
+[2026-02-18 13:08:20] Processed 576000 chunks
+[2026-02-18 13:08:20] Processing ConflictingChunkReport_00576.json
+[2026-02-18 13:08:20] Processed 577000 chunks
+[2026-02-18 13:08:20] Processing ConflictingChunkReport_00577.json
+[2026-02-18 13:08:22] Processed 578000 chunks
+[2026-02-18 13:08:22] Processing ConflictingChunkReport_00578.json
+[2026-02-18 13:08:22] Wrote 1000 → train_part_157.json
+[2026-02-18 13:08:27] Processed 579000 chunks
+[2026-02-18 13:08:28] Processing ConflictingChunkReport_00579.json
+[2026-02-18 13:08:30] Processed 580000 chunks
+[2026-02-18 13:08:30] Processing ConflictingChunkReport_00580.json
+[2026-02-18 13:08:32] Wrote 1000 → test_part_35.json
+[2026-02-18 13:08:36] Processed 581000 chunks
+[2026-02-18 13:08:36] Processing ConflictingChunkReport_00581.json
+[2026-02-18 13:08:37] Processed 582000 chunks
+[2026-02-18 13:08:37] Processing ConflictingChunkReport_00582.json
+[2026-02-18 13:08:41] Processed 583000 chunks
+[2026-02-18 13:08:41] Processing ConflictingChunkReport_00583.json
+[2026-02-18 13:08:46] Processed 584000 chunks
+[2026-02-18 13:08:46] Processing ConflictingChunkReport_00584.json
+[2026-02-18 13:08:50] Wrote 1000 → test_part_36.json
+[2026-02-18 13:08:54] Processed 585000 chunks
+[2026-02-18 13:08:54] Processing ConflictingChunkReport_00585.json
+[2026-02-18 13:09:01] Processed 586000 chunks
+[2026-02-18 13:09:01] Processing ConflictingChunkReport_00586.json
+[2026-02-18 13:09:04] Wrote 1000 → test_part_37.json
+[2026-02-18 13:09:06] Processed 587000 chunks
+[2026-02-18 13:09:06] Processing ConflictingChunkReport_00587.json
+[2026-02-18 13:09:08] Wrote 1000 → train_part_158.json
+[2026-02-18 13:09:10] Processed 588000 chunks
+[2026-02-18 13:09:10] Processing ConflictingChunkReport_00588.json
+[2026-02-18 13:09:15] Processed 589000 chunks
+[2026-02-18 13:09:15] Processing ConflictingChunkReport_00589.json
+[2026-02-18 13:09:21] Processed 590000 chunks
+[2026-02-18 13:09:21] Processing ConflictingChunkReport_00590.json
+[2026-02-18 13:09:25] Processed 591000 chunks
+[2026-02-18 13:09:25] Processing ConflictingChunkReport_00591.json
+[2026-02-18 13:09:27] Wrote 1000 → train_part_159.json
+[2026-02-18 13:09:30] Processed 592000 chunks
+[2026-02-18 13:09:30] Processing ConflictingChunkReport_00592.json
+[2026-02-18 13:09:30] Wrote 1000 → test_part_38.json
+[2026-02-18 13:09:33] Processed 593000 chunks
+[2026-02-18 13:09:33] Processing ConflictingChunkReport_00593.json
+[2026-02-18 13:09:35] Processed 594000 chunks
+[2026-02-18 13:09:35] Processing ConflictingChunkReport_00594.json
+[2026-02-18 13:09:38] Processed 595000 chunks
+[2026-02-18 13:09:38] Processing ConflictingChunkReport_00595.json
+[2026-02-18 13:09:39] Wrote 1000 → test_part_39.json
+[2026-02-18 13:09:41] Processed 596000 chunks
+[2026-02-18 13:09:41] Processing ConflictingChunkReport_00596.json
+[2026-02-18 13:09:45] Processed 597000 chunks
+[2026-02-18 13:09:45] Processing ConflictingChunkReport_00597.json
+[2026-02-18 13:09:48] Wrote 1000 → test_part_40.json
+[2026-02-18 13:09:49] Processed 598000 chunks
+[2026-02-18 13:09:49] Processing ConflictingChunkReport_00598.json
+[2026-02-18 13:09:56] Processed 599000 chunks
+[2026-02-18 13:09:56] Processing ConflictingChunkReport_00599.json
+[2026-02-18 13:10:01] Processed 600000 chunks
+[2026-02-18 13:10:01] Processing ConflictingChunkReport_00600.json
+[2026-02-18 13:10:02] Wrote 1000 → test_part_41.json
+[2026-02-18 13:10:06] Processed 601000 chunks
+[2026-02-18 13:10:06] Processing ConflictingChunkReport_00601.json
+[2026-02-18 13:10:09] Processed 602000 chunks
+[2026-02-18 13:10:09] Processing ConflictingChunkReport_00602.json
+[2026-02-18 13:10:09] Final write 305 → train_part_160.json
+[2026-02-18 13:10:09] Final write 689 → test_part_42.json
+[2026-02-18 13:10:09] ======================================================================
+[2026-02-18 13:10:09] ✅ BUILD COMPLETE
+[2026-02-18 13:10:09] Processed chunks: 602038
+[2026-02-18 13:10:09] Train examples: 160000
+[2026-02-18 13:10:09] Test examples: 42000
+[2026-02-18 13:10:09] Skipped invalid: 378768
+[2026-02-18 13:10:09] Skipped token limit: 20276
+[2026-02-18 13:10:09] ======================================================================
